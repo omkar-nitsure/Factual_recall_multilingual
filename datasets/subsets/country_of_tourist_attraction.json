@@ -1,0 +1,479 @@
+{"en": {"subj": "Royal Palace of Madrid", "obj": "Spain"}, "hi": {"subj": "मैड्रिड का रॉयल पैलेस", "obj": "स्पेन"}, "bn": {"subj": "মাদ্রিদের রাজপ্রাসাদ", "obj": "স্পেন"}}
+{"en": {"subj": "Lugnaquilla", "obj": "Republic of Ireland"}, "hi": {"subj": "लुग्नाक्विला", "obj": "आयरलैंड गणराज्य"}, "bn": {"subj": "লুগনাকুইলা", "obj": "আয়ারল্যান্ড প্রজাতন্ত্র"}}
+{"en": {"subj": "Graceland", "obj": "United States of America"}, "hi": {"subj": "ग्रेसलैंड", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "গ্রেসল্যান্ড", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Cloud Gate", "obj": "United States of America"}, "hi": {"subj": "क्लाउड गेट", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "ক্লাউড গেট", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Winchester Mystery House", "obj": "United States of America"}, "hi": {"subj": "विंचेस्टर मिस्ट्री हाउस", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "উইনচেস্টার মিস্ট্রি হাউস", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Sensō-ji", "obj": "Japan"}, "hi": {"subj": "Senso जी", "obj": "जापान"}, "bn": {"subj": "সেনসো-জি", "obj": "জাপান"}}
+{"en": {"subj": "Apapa", "obj": "Nigeria"}, "hi": {"subj": "अप्पा", "obj": "नाइजीरिया"}, "bn": {"subj": "আপাপা", "obj": "নাইজেরিয়া"}}
+{"en": {"subj": "Singapore Indoor Stadium", "obj": "Singapore"}, "hi": {"subj": "सिंगापुर इंडोर स्टेडियम", "obj": "सिंगापुर"}, "bn": {"subj": "সিঙ্গাপুর ইন্ডোর স্টেডিয়াম", "obj": "সিঙ্গাপুর"}}
+{"en": {"subj": "Osun-Osogbo", "obj": "Nigeria"}, "hi": {"subj": "ओसून-ओसोग्बो", "obj": "नाइजीरिया"}, "bn": {"subj": "ওসুন-ওসোগবো", "obj": "নাইজেরিয়া"}}
+{"en": {"subj": "Milad Tower", "obj": "Iran"}, "hi": {"subj": "मिलाद टॉवर", "obj": "ईरान"}, "bn": {"subj": "মিলাদ টাওয়ার", "obj": "ইরান"}}
+{"en": {"subj": "Gardens by the Bay", "obj": "Singapore"}, "hi": {"subj": "खाड़ी के किनारे बाग", "obj": "सिंगापुर"}, "bn": {"subj": "উপসাগরের পাশে উদ্যান", "obj": "সিঙ্গাপুর"}}
+{"en": {"subj": "Golden Gate Park", "obj": "United States of America"}, "hi": {"subj": "गोल्डन गेट पार्क", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "গোল্ডেন গেট পার্ক", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Kalmar Castle", "obj": "Sweden"}, "hi": {"subj": "काल्मार कैसल", "obj": "स्वीडन"}, "bn": {"subj": "কালমার দুর্গ", "obj": "সুইডেন"}}
+{"en": {"subj": "Stockholm City Hall", "obj": "Sweden"}, "hi": {"subj": "स्टॉकहोम सिटी हॉल", "obj": "स्वीडन"}, "bn": {"subj": "স্টকহোম সিটি হল", "obj": "সুইডেন"}}
+{"en": {"subj": "Riddarholm Church", "obj": "Sweden"}, "hi": {"subj": "रिडरहोम चर्च", "obj": "स्वीडन"}, "bn": {"subj": "রিডারহোম চার্চ", "obj": "সুইডেন"}}
+{"en": {"subj": "Lake Powell", "obj": "United States of America"}, "hi": {"subj": "लेक पॉवेल", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "লেক পাওয়েল", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Arkansas State Capitol", "obj": "United States of America"}, "hi": {"subj": "अर्कांसस राज्य कैपिटल", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "আরকানসাস স্টেট ক্যাপিটল", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Machu Picchu", "obj": "Peru"}, "hi": {"subj": "माचू पिचू", "obj": "पेरू"}, "bn": {"subj": "মাচু পিচ্চু", "obj": "পেরু"}}
+{"en": {"subj": "Batu Caves", "obj": "Malaysia"}, "hi": {"subj": "बाटू गुफाएं", "obj": "मलेशिया"}, "bn": {"subj": "বাতু গুহা", "obj": "মালয়েশিয়া"}}
+{"en": {"subj": "Sheikh Zayed Mosque", "obj": "United Arab Emirates"}, "hi": {"subj": "शेख़ ज़ायद मस्जिद", "obj": "संयुक्त अरब अमीरात"}, "bn": {"subj": "শেখ জায়েদ মসজিদ", "obj": "সংযুক্ত আরব আমিরাত"}}
+{"en": {"subj": "Wat Arun", "obj": "Thailand"}, "hi": {"subj": "वाट अरुण", "obj": "थाईलैंड"}, "bn": {"subj": "ওয়াট অরুণ", "obj": "থাইল্যান্ড"}}
+{"en": {"subj": "Las Vegas Strip", "obj": "United States of America"}, "hi": {"subj": "लास वेगास स्ट्रिप", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "লাস ভেগাস স্ট্রিপ", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Yellowstone National Park", "obj": "United States of America"}, "hi": {"subj": "येलोस्टोन राष्ट्रीय उद्यान", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "ইয়েলোস্টোন জাতীয় উদ্যান", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Mount Everest", "obj": "Nepal"}, "hi": {"subj": "माउंट एवरेस्ट", "obj": "नेपाल"}, "bn": {"subj": "মাউন্ট এভারেস্ট", "obj": "নেপাল"}}
+{"en": {"subj": "Space Needle", "obj": "United States of America"}, "hi": {"subj": "स्पेस नीडल", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "স্পেস সুই", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Petra", "obj": "Jordan"}, "hi": {"subj": "पेट्रा", "obj": "जॉर्डन"}, "bn": {"subj": "পেট্রা", "obj": "জর্ডন"}}
+{"en": {"subj": "Mecca", "obj": "Saudi Arabia"}, "hi": {"subj": "मक्का", "obj": "सऊदी अरब"}, "bn": {"subj": "মক্কা", "obj": "সৌদি আরব"}}
+{"en": {"subj": "Mount Kilimanjaro", "obj": "Tanzania"}, "hi": {"subj": "माउंट किलिमंजारो", "obj": "तंजानिया"}, "bn": {"subj": "কিলিমাঞ্জারো পর্বত", "obj": "তানজানিয়া"}}
+{"en": {"subj": "Taj Mahal", "obj": "India"}, "hi": {"subj": "ताज महल", "obj": "भारत"}, "bn": {"subj": "তাজমহল", "obj": "ভারত"}}
+{"en": {"subj": "Empire State Building", "obj": "United States of America"}, "hi": {"subj": "एम्पायर स्टेट बिल्डिंग", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "এম্পায়ার স্টেট বিল্ডিং", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Statue of Liberty", "obj": "United States of America"}, "hi": {"subj": "स्टेचू ऑफ़ लिबर्टी", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "স্বাধীনতার মূর্তি", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "The Pentagon", "obj": "United States of America"}, "hi": {"subj": "पेंटागन", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "পেন্টাগন", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "One World Trade Center", "obj": "United States of America"}, "hi": {"subj": "वर्ल्ड ट्रेड सेंटर", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "ওয়ান ওয়ার্ল্ড ট্রেড সেন্টার", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Times Square", "obj": "United States of America"}, "hi": {"subj": "टाइम्स स्क्वायर", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "টাইমস স্কয়ার", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Rockefeller Center", "obj": "United States of America"}, "hi": {"subj": "रॉकफेलर सेंटर", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "রকফেলার সেন্টার", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Grand Central Terminal", "obj": "United States of America"}, "hi": {"subj": "ग्रांड सेंट्रल टर्मिनल", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "গ্র্যান্ড সেন্ট্রাল টার্মিনাল", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Burj Khalifa", "obj": "United Arab Emirates"}, "hi": {"subj": "बुर्ज खलीफा", "obj": "संयुक्त अरब अमीरात"}, "bn": {"subj": "বুর্জ খলিফা", "obj": "সংযুক্ত আরব আমিরাত"}}
+{"en": {"subj": "Busan", "obj": "South Korea"}, "hi": {"subj": "बुसान", "obj": "दक्षिण कोरिया"}, "bn": {"subj": "বুসান", "obj": "দক্ষিণ কোরিয়া"}}
+{"en": {"subj": "Willis Tower", "obj": "United States of America"}, "hi": {"subj": "विलिस टॉवर", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "উইলিস টাওয়ার", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Niagara Falls", "obj": "Canada"}, "hi": {"subj": "नायग्रा फॉल्स", "obj": "कनाडा"}, "bn": {"subj": "নায়াগ্রা জলপ্রপাত", "obj": "কানাডা"}}
+{"en": {"subj": "Niagara Falls", "obj": "United States of America"}, "hi": {"subj": "नायग्रा फॉल्स", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "নায়াগ্রা জলপ্রপাত", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Titicaca", "obj": "Peru"}, "hi": {"subj": "टिटिकासा", "obj": "पेरू"}, "bn": {"subj": "টিটিকাকা", "obj": "পেরু"}}
+{"en": {"subj": "Titicaca", "obj": "Bolivia"}, "hi": {"subj": "टिटिकासा", "obj": "बोलीविया"}, "bn": {"subj": "টিটিকাকা", "obj": "বলিভিয়া"}}
+{"en": {"subj": "White House", "obj": "United States of America"}, "hi": {"subj": "सफेद घर", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "হোয়াইট হাউস", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Iguaçu Falls", "obj": "Argentina"}, "hi": {"subj": "इग्वासू जलप्रपात", "obj": "अर्जेंटीना"}, "bn": {"subj": "ইগুয়াচু জলপ্রপাত", "obj": "আর্জেন্টিনা"}}
+{"en": {"subj": "Galapagos Islands", "obj": "Ecuador"}, "hi": {"subj": "गैलापागोस द्वीप समूह", "obj": "इक्वेडोर"}, "bn": {"subj": "গ্যালাপাগোস দ্বীপপুঞ্জ", "obj": "ইকুয়েডর"}}
+{"en": {"subj": "Mount Fuji", "obj": "Japan"}, "hi": {"subj": "फ़ूजी पर्वत", "obj": "जापान"}, "bn": {"subj": "মাউন্ট ফুজি", "obj": "জাপান"}}
+{"en": {"subj": "Marina Bay", "obj": "Singapore"}, "hi": {"subj": "मरीना बे", "obj": "सिंगापुर"}, "bn": {"subj": "মেরিনা বে", "obj": "সিঙ্গাপুর"}}
+{"en": {"subj": "Damavand", "obj": "Iran"}, "hi": {"subj": "दमावंद", "obj": "ईरान"}, "bn": {"subj": "দামাভান্দ", "obj": "ইরান"}}
+{"en": {"subj": "Oslo Opera House", "obj": "Norway"}, "hi": {"subj": "ओस्लो ओपेरा हाउस", "obj": "नॉर्वे"}, "bn": {"subj": "অসলো অপেরা হাউস", "obj": "নরওয়ে"}}
+{"en": {"subj": "Angkor Wat", "obj": "Cambodia"}, "hi": {"subj": "अंगकोरवाट", "obj": "कंबोडिया"}, "bn": {"subj": "অ্যাংকর ওয়াট", "obj": "কম্বোডিয়া"}}
+{"en": {"subj": "Golden Gate Bridge", "obj": "United States of America"}, "hi": {"subj": "गोल्डन गेट ब्रिज", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "গোল্ডেন গেট ব্রিজ", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Sydney Opera House", "obj": "Australia"}, "hi": {"subj": "सिडनी ओपेरा हाउस", "obj": "ऑस्ट्रेलिया"}, "bn": {"subj": "সিডনি অপেরা হাউস", "obj": "অস্ট্রেলিয়া"}}
+{"en": {"subj": "Buda Castle", "obj": "Hungary"}, "hi": {"subj": "बुडा कैसल", "obj": "हंगरी"}, "bn": {"subj": "বুদা দুর্গ", "obj": "হাঙ্গেরি"}}
+{"en": {"subj": "Alhambra", "obj": "Spain"}, "hi": {"subj": "Alhambra", "obj": "स्पेन"}, "bn": {"subj": "আলহাম্বরা", "obj": "স্পেন"}}
+{"en": {"subj": "Faneuil Hall", "obj": "United States of America"}, "hi": {"subj": "फैनुइल हॉल", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "ফানুইল হল", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Altare della Patria", "obj": "Italy"}, "hi": {"subj": "अल्टारे डेला पैट्रिया", "obj": "इटली"}, "bn": {"subj": "আলতারে ডেলা প্যাট্রিয়া", "obj": "ইতালি"}}
+{"en": {"subj": "Mount Everest", "obj": "People's Republic of China"}, "hi": {"subj": "माउंट एवरेस्ट", "obj": "चीनी जनवादी गणराज्य"}, "bn": {"subj": "মাউন্ট এভারেস্ট", "obj": "গণপ্রজাতন্ত্রী চীন"}}
+{"en": {"subj": "Iguaçu Falls", "obj": "Brazil"}, "hi": {"subj": "इग्वासू जलप्रपात", "obj": "ब्राज़िल"}, "bn": {"subj": "ইগুয়াচু জলপ্রপাত", "obj": "ব্রাজিল"}}
+{"en": {"subj": "Checkpoint Charlie", "obj": "Germany"}, "hi": {"subj": "चेकपॉइंट चार्ली", "obj": "जर्मनी"}, "bn": {"subj": "চেকপয়েন্ট চার্লি", "obj": "জার্মানি"}}
+{"en": {"subj": "Potala Palace", "obj": "People's Republic of China"}, "hi": {"subj": "पोताला पैलेस", "obj": "चीनी जनवादी गणराज्य"}, "bn": {"subj": "পোটালা প্রাসাদ", "obj": "গণপ্রজাতন্ত্রী চীন"}}
+{"en": {"subj": "Mount Ararat", "obj": "Turkey"}, "hi": {"subj": "माउंट अरारत", "obj": "टर्की"}, "bn": {"subj": "আরারাত পর্বত", "obj": "তুরস্ক"}}
+{"en": {"subj": "Christ the Redeemer", "obj": "Brazil"}, "hi": {"subj": "ईसा एक उद्धारक", "obj": "ब्राज़िल"}, "bn": {"subj": "খ্রিস্ট দ্য রিডিমার", "obj": "ব্রাজিল"}}
+{"en": {"subj": "Forbidden City", "obj": "People's Republic of China"}, "hi": {"subj": "फॉरबिडन सिटी", "obj": "चीनी जनवादी गणराज्य"}, "bn": {"subj": "নিষিদ্ধ শহর", "obj": "গণপ্রজাতন্ত্রী চীন"}}
+{"en": {"subj": "Sultan Ahmed Mosque", "obj": "Turkey"}, "hi": {"subj": "सुल्तान अहमद मस्जिद", "obj": "टर्की"}, "bn": {"subj": "সুলতান আহমেদ মসজিদ", "obj": "তুরস্ক"}}
+{"en": {"subj": "Shanghai World Financial Center", "obj": "People's Republic of China"}, "hi": {"subj": "शंघाई विश्व वित्तीय केंद्र", "obj": "चीनी जनवादी गणराज्य"}, "bn": {"subj": "সাংহাই ওয়ার্ল্ড ফাইন্যান্সিয়াল সেন্টার", "obj": "গণপ্রজাতন্ত্রী চীন"}}
+{"en": {"subj": "Galata Bridge", "obj": "Turkey"}, "hi": {"subj": "गलाटा ब्रिज", "obj": "टर्की"}, "bn": {"subj": "গালাতা সেতু", "obj": "তুরস্ক"}}
+{"en": {"subj": "Anadoluhisarı", "obj": "Turkey"}, "hi": {"subj": "अनादोलुहिसारी", "obj": "टर्की"}, "bn": {"subj": "আনাদোলুহিসারি", "obj": "তুরস্ক"}}
+{"en": {"subj": "Brandenburg Gate", "obj": "Germany"}, "hi": {"subj": "ब्रैंडेनबर्ग गेट", "obj": "जर्मनी"}, "bn": {"subj": "ব্র্যান্ডেনবার্গ গেট", "obj": "জার্মানি"}}
+{"en": {"subj": "Tower Bridge", "obj": "United Kingdom"}, "hi": {"subj": "टावर ब्रिज", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "টাওয়ার ব্রিজ", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Rumelihisarı", "obj": "Turkey"}, "hi": {"subj": "रुमेलिहिसारी", "obj": "टर्की"}, "bn": {"subj": "রুমেলিহিসারি", "obj": "তুরস্ক"}}
+{"en": {"subj": "Galata Tower", "obj": "Turkey"}, "hi": {"subj": "गलाटा टॉवर", "obj": "टर्की"}, "bn": {"subj": "গালাটা টাওয়ার", "obj": "তুরস্ক"}}
+{"en": {"subj": "Millau Viaduct", "obj": "France"}, "hi": {"subj": "मिलौ वियाडक्ट", "obj": "फ्रांस"}, "bn": {"subj": "মিলাউ ভায়াডাক্ট", "obj": "ফ্রান্স"}}
+{"en": {"subj": "Pantheon", "obj": "Italy"}, "hi": {"subj": "सब देवताओं का मंदिर", "obj": "इटली"}, "bn": {"subj": "প্যান্থিয়ন", "obj": "ইতালি"}}
+{"en": {"subj": "Falkirk Wheel", "obj": "United Kingdom"}, "hi": {"subj": "फाल्किर्क व्हील", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "ফালকির্ক চাকা", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Ben Nevis", "obj": "United Kingdom"}, "hi": {"subj": "बेन नेविस", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "বেন নেভিস", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Giant's Causeway", "obj": "United Kingdom"}, "hi": {"subj": "जायंट्स कॉजवे", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "জায়ান্টস কজওয়ে", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Qol Şärif Mosque", "obj": "Russia"}, "hi": {"subj": "कोल शरीफ मस्जिद", "obj": "रूस"}, "bn": {"subj": "কোল শরিফ মসজিদ", "obj": "রাশিয়া"}}
+{"en": {"subj": "Carrow Road", "obj": "United Kingdom"}, "hi": {"subj": "कैरो रोड", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "ক্যারো রোড", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Lake Van", "obj": "Turkey"}, "hi": {"subj": "लेक वैन", "obj": "टर्की"}, "bn": {"subj": "লেক ভ্যান", "obj": "তুরস্ক"}}
+{"en": {"subj": "Mount Erciyes", "obj": "Turkey"}, "hi": {"subj": "माउंट एरसियेस", "obj": "टर्की"}, "bn": {"subj": "মাউন্ট এরসিয়েস", "obj": "তুরস্ক"}}
+{"en": {"subj": "Trafalgar Square", "obj": "United Kingdom"}, "hi": {"subj": "ट्राफलगर स्क्वायर", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "ট্রাফালগার স্কয়ার", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "St. Basil's Cathedral", "obj": "Russia"}, "hi": {"subj": "सेंट बेसिल्स कैथेड्रल", "obj": "रूस"}, "bn": {"subj": "সেন্ট বেসিলের ক্যাথেড্রাল", "obj": "রাশিয়া"}}
+{"en": {"subj": "Luxor", "obj": "Egypt"}, "hi": {"subj": "लक्सर", "obj": "मिस्र"}, "bn": {"subj": "লুক্সর", "obj": "মিশর"}}
+{"en": {"subj": "The Great Sphinx", "obj": "Egypt"}, "hi": {"subj": "महान स्फिंक्स", "obj": "मिस्र"}, "bn": {"subj": "দ্য গ্রেট স্ফিংস", "obj": "মিশর"}}
+{"en": {"subj": "Acropolis of Athens", "obj": "Greece"}, "hi": {"subj": "एथेंस का एक्रोपोलिस", "obj": "ग्रीस"}, "bn": {"subj": "এথেন্সের অ্যাক্রোপলিস", "obj": "গ্রীস"}}
+{"en": {"subj": "Moscow Kremlin", "obj": "Russia"}, "hi": {"subj": "मास्को क्रेमलिन", "obj": "रूस"}, "bn": {"subj": "মস্কো ক্রেমলিন", "obj": "রাশিয়া"}}
+{"en": {"subj": "Palais des Papes", "obj": "France"}, "hi": {"subj": "पैलेस डेस पेप्स", "obj": "फ्रांस"}, "bn": {"subj": "প্যালেস ডেস পাপেস", "obj": "ফ্রান্স"}}
+{"en": {"subj": "Tsar Bell", "obj": "Russia"}, "hi": {"subj": "ज़ार बेल", "obj": "रूस"}, "bn": {"subj": "জার বেল", "obj": "রাশিয়া"}}
+{"en": {"subj": "Tsaritsyno Park", "obj": "Russia"}, "hi": {"subj": "त्सारित्सिनो पार्क", "obj": "रूस"}, "bn": {"subj": "জারিতসিনো পার্ক", "obj": "রাশিয়া"}}
+{"en": {"subj": "Moulin Rouge", "obj": "France"}, "hi": {"subj": "मूलान रूज", "obj": "फ्रांस"}, "bn": {"subj": "মৌলিন রুজ", "obj": "ফ্রান্স"}}
+{"en": {"subj": "Fernsehturm Berlin", "obj": "Germany"}, "hi": {"subj": "फ़र्नसेहटुरम बर्लिन", "obj": "जर्मनी"}, "bn": {"subj": "ফার্নসেহটার্ম বার্লিন", "obj": "জার্মানি"}}
+{"en": {"subj": "Reichstag", "obj": "Germany"}, "hi": {"subj": "रैहस्टाग", "obj": "जर्मनी"}, "bn": {"subj": "রাইখস্ট্যাগ", "obj": "জার্মানি"}}
+{"en": {"subj": "Museum Island", "obj": "Germany"}, "hi": {"subj": "संग्रहालय द्वीप", "obj": "जर्मनी"}, "bn": {"subj": "জাদুঘর দ্বীপ", "obj": "জার্মানি"}}
+{"en": {"subj": "Alexanderplatz", "obj": "Germany"}, "hi": {"subj": "अलेक्जेंडरप्लात्ज़", "obj": "जर्मनी"}, "bn": {"subj": "আলেকজান্ডারপ্লাটজ", "obj": "জার্মানি"}}
+{"en": {"subj": "Rothenburg ob der Tauber", "obj": "Germany"}, "hi": {"subj": "रोथेनबर्ग ओब डेर ताउबर", "obj": "जर्मनी"}, "bn": {"subj": "রোথেনবার্গ অব ডের টাউবার", "obj": "জার্মানি"}}
+{"en": {"subj": "Berlin Cathedral", "obj": "Germany"}, "hi": {"subj": "बर्लिन कैथेड्रल", "obj": "जर्मनी"}, "bn": {"subj": "বার্লিন ক্যাথেড্রাল", "obj": "জার্মানি"}}
+{"en": {"subj": "Berlin Zoological Garden", "obj": "Germany"}, "hi": {"subj": "बर्लिन प्राणि उद्यान", "obj": "जर्मनी"}, "bn": {"subj": "বার্লিন জুওলজিক্যাল গার্ডেন", "obj": "জার্মানি"}}
+{"en": {"subj": "Zwinger", "obj": "Germany"}, "hi": {"subj": "ज़्विंगर", "obj": "जर्मनी"}, "bn": {"subj": "জুইঙ্গার", "obj": "জার্মানি"}}
+{"en": {"subj": "Victoria Harbour", "obj": "People's Republic of China"}, "hi": {"subj": "विक्टोरिया बंदरगाह", "obj": "चीनी जनवादी गणराज्य"}, "bn": {"subj": "ভিক্টোরিয়া হারবার", "obj": "গণপ্রজাতন্ত্রী চীন"}}
+{"en": {"subj": "Bletchley Park", "obj": "United Kingdom"}, "hi": {"subj": "ब्लेच्ले पार्क", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "ব্লেচলি পার্ক", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "London Eye", "obj": "United Kingdom"}, "hi": {"subj": "लंदन आई", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "লন্ডন আই", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Morskie Oko", "obj": "Poland"}, "hi": {"subj": "मोर्सकी ओको", "obj": "पोलैंड"}, "bn": {"subj": "মোর্স্কি ওকো", "obj": "পোল্যান্ড"}}
+{"en": {"subj": "Topkapı Palace", "obj": "Turkey"}, "hi": {"subj": "तोपकापी पैलेस", "obj": "टर्की"}, "bn": {"subj": "তোপকাপি প্রাসাদ", "obj": "তুরস্ক"}}
+{"en": {"subj": "Lascaux", "obj": "France"}, "hi": {"subj": "लैसकॉक्स", "obj": "फ्रांस"}, "bn": {"subj": "লাসকক্স", "obj": "ফ্রান্স"}}
+{"en": {"subj": "St Mark's Basilica", "obj": "Italy"}, "hi": {"subj": "सेंट मार्क बेसिलिका", "obj": "इटली"}, "bn": {"subj": "সেন্ট মার্ক্স ব্যাসিলিকা", "obj": "ইতালি"}}
+{"en": {"subj": "Knossos", "obj": "Greece"}, "hi": {"subj": "Knossos", "obj": "ग्रीस"}, "bn": {"subj": "নসোস", "obj": "গ্রীস"}}
+{"en": {"subj": "St Paul's Cathedral", "obj": "United Kingdom"}, "hi": {"subj": "सेंट पॉल कैथेड्रल", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "সেন্ট পলের ক্যাথেড্রাল", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Egyptian pyramids", "obj": "Egypt"}, "hi": {"subj": "मिस्र के पिरामिड", "obj": "मिस्र"}, "bn": {"subj": "মিশরীয় পিরামিড", "obj": "মিশর"}}
+{"en": {"subj": "Ortaköy Mosque", "obj": "Turkey"}, "hi": {"subj": "ओर्ताकोय मस्जिद", "obj": "टर्की"}, "bn": {"subj": "ওরতাকোয় মসজিদ", "obj": "তুরস্ক"}}
+{"en": {"subj": "Süleymaniye Mosque", "obj": "Turkey"}, "hi": {"subj": "सुलेमानिये मस्जिद", "obj": "टर्की"}, "bn": {"subj": "সুলেমানিয়ে মসজিদ", "obj": "তুরস্ক"}}
+{"en": {"subj": "Roman Forum", "obj": "Italy"}, "hi": {"subj": "रोमन फोरम", "obj": "इटली"}, "bn": {"subj": "রোমান ফোরাম", "obj": "ইতালি"}}
+{"en": {"subj": "Ostankino Tower", "obj": "Russia"}, "hi": {"subj": "ओस्टैंकिनो टॉवर", "obj": "रूस"}, "bn": {"subj": "ওস্তানকিনো টাওয়ার", "obj": "রাশিয়া"}}
+{"en": {"subj": "Trevi Fountain", "obj": "Italy"}, "hi": {"subj": "ट्रेवी फव्वारा", "obj": "इटली"}, "bn": {"subj": "ট্রেভি ফাউন্টেন", "obj": "ইতালি"}}
+{"en": {"subj": "Montmartre", "obj": "France"}, "hi": {"subj": "मोंटमार्ट्रे", "obj": "फ्रांस"}, "bn": {"subj": "মন্টমার্ট্রে", "obj": "ফ্রান্স"}}
+{"en": {"subj": "Pont du Gard", "obj": "France"}, "hi": {"subj": "पोंट डु गार्ड", "obj": "फ्रांस"}, "bn": {"subj": "পন্ট ডু গার্ড", "obj": "ফ্রান্স"}}
+{"en": {"subj": "Doge's Palace", "obj": "Italy"}, "hi": {"subj": "डोगे का महल", "obj": "इटली"}, "bn": {"subj": "ডোজের প্রাসাদ", "obj": "ইতালি"}}
+{"en": {"subj": "30 St Mary Axe", "obj": "United Kingdom"}, "hi": {"subj": "30 सेंट मैरी एक्स", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "৩০ সেন্ট মেরি অ্যাক্স", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Downing Street", "obj": "United Kingdom"}, "hi": {"subj": "डाउनिंग स्ट्रीट", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "ডাউনিং স্ট্রিট", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Royal Observatory", "obj": "United Kingdom"}, "hi": {"subj": "रॉयल वेधशाला", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "রয়েল অবজারভেটরি", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Prague Castle", "obj": "Czech Republic"}, "hi": {"subj": "प्राग कैसल", "obj": "चेक रिपब्लिक"}, "bn": {"subj": "প্রাগ দুর্গ", "obj": "চেক প্রজাতন্ত্র"}}
+{"en": {"subj": "Mole Antonelliana", "obj": "Italy"}, "hi": {"subj": "मोल एंटोनेलियाना", "obj": "इटली"}, "bn": {"subj": "মোল আন্তোনেলিয়ানা", "obj": "ইতালি"}}
+{"en": {"subj": "Leshan Giant Buddha", "obj": "People's Republic of China"}, "hi": {"subj": "लेशान विशाल बुद्ध", "obj": "चीनी जनवादी गणराज्य"}, "bn": {"subj": "লেশান জায়ান্ট বুদ্ধ", "obj": "গণপ্রজাতন্ত্রী চীন"}}
+{"en": {"subj": "Spandau Citadel", "obj": "Germany"}, "hi": {"subj": "स्पांडौ गढ़", "obj": "जर्मनी"}, "bn": {"subj": "স্পান্ডাউ দুর্গ", "obj": "জার্মানি"}}
+{"en": {"subj": "Mariinsky Theatre", "obj": "Russia"}, "hi": {"subj": "मरिंस्की थिएटर", "obj": "रूस"}, "bn": {"subj": "মারিইনস্কি থিয়েটার", "obj": "রাশিয়া"}}
+{"en": {"subj": "Basilica of San Francesco d'Assisi", "obj": "Italy"}, "hi": {"subj": "सैन फ्रांसेस्को डी'असीसी का बेसिलिका", "obj": "इटली"}, "bn": {"subj": "সান ফ্রান্সেস্কো ডি'অ্যাসিসির ব্যাসিলিকা", "obj": "ইতালি"}}
+{"en": {"subj": "Drottningholm Palace", "obj": "Sweden"}, "hi": {"subj": "ड्रोटिंगहोम पैलेस", "obj": "स्वीडन"}, "bn": {"subj": "ড্রটনিংহোম প্রাসাদ", "obj": "সুইডেন"}}
+{"en": {"subj": "Ponte Vecchio", "obj": "Italy"}, "hi": {"subj": "पोंटे वेच्चियो", "obj": "इटली"}, "bn": {"subj": "পন্টে ভেকিও", "obj": "ইতালি"}}
+{"en": {"subj": "Panathenaic Stadium", "obj": "Greece"}, "hi": {"subj": "पैनाथेनिक स्टेडियम", "obj": "ग्रीस"}, "bn": {"subj": "প্যানাথেনিক স্টেডিয়াম", "obj": "গ্রীস"}}
+{"en": {"subj": "Lake Tuz", "obj": "Turkey"}, "hi": {"subj": "तुज़ झील", "obj": "टर्की"}, "bn": {"subj": "তুজ হ্রদ", "obj": "তুরস্ক"}}
+{"en": {"subj": "Edinburgh Castle", "obj": "United Kingdom"}, "hi": {"subj": "एडिनबर्ग कैसल", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "এডিনবার্গ দুর্গ", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Lincoln Memorial", "obj": "United States of America"}, "hi": {"subj": "लिंकन मेमोरियल", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "লিংকন মেমোরিয়াল", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Church of the Savior on Blood", "obj": "Russia"}, "hi": {"subj": "रक्त पर उद्धारकर्ता चर्च", "obj": "रूस"}, "bn": {"subj": "রক্তের উপর ত্রাণকর্তার চার্চ", "obj": "রাশিয়া"}}
+{"en": {"subj": "Piccadilly Circus", "obj": "United Kingdom"}, "hi": {"subj": "पिकाडिली सर्कस", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "পিকাডিলি সার্কাস", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Cappadocia", "obj": "Turkey"}, "hi": {"subj": "Cappadocia", "obj": "टर्की"}, "bn": {"subj": "ক্যাপাডোসিয়া", "obj": "তুরস্ক"}}
+{"en": {"subj": "Piazza San Marco", "obj": "Italy"}, "hi": {"subj": "पियाज़ा सैन मार्को", "obj": "इटली"}, "bn": {"subj": "পিয়াজা সান মার্কো", "obj": "ইতালি"}}
+{"en": {"subj": "Antwerp Zoo", "obj": "Belgium"}, "hi": {"subj": "एंटवर्प चिड़ियाघर", "obj": "बेल्जियम"}, "bn": {"subj": "অ্যান্টওয়ার্প চিড়িয়াখানা", "obj": "বেলজিয়াম"}}
+{"en": {"subj": "Oriental Pearl Tower", "obj": "People's Republic of China"}, "hi": {"subj": "ओरिएंटल पर्ल टॉवर", "obj": "चीनी जनवादी गणराज्य"}, "bn": {"subj": "ওরিয়েন্টাল পার্ল টাওয়ার", "obj": "গণপ্রজাতন্ত্রী চীন"}}
+{"en": {"subj": "Cueva de las Manos", "obj": "Argentina"}, "hi": {"subj": "कुएवा डे लास मैनोस", "obj": "अर्जेंटीना"}, "bn": {"subj": "কুয়েভা দে লাস মানোস", "obj": "আর্জেন্টিনা"}}
+{"en": {"subj": "Arches National Park", "obj": "United States of America"}, "hi": {"subj": "आर्चेस राष्ट्रीय उद्यान", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "আর্চেস জাতীয় উদ্যান", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Königsberg Cathedral", "obj": "Russia"}, "hi": {"subj": "कोनिग्सबर्ग कैथेड्रल", "obj": "रूस"}, "bn": {"subj": "কোনিগসবার্গ ক্যাথেড্রাল", "obj": "রাশিয়া"}}
+{"en": {"subj": "Zuma Rock", "obj": "Nigeria"}, "hi": {"subj": "ज़ूमा रॉक", "obj": "नाइजीरिया"}, "bn": {"subj": "জুমা রক", "obj": "নাইজেরিয়া"}}
+{"en": {"subj": "Cliffs of Moher", "obj": "Republic of Ireland"}, "hi": {"subj": "क्लिफ ऑफ मदर", "obj": "आयरलैंड गणराज्य"}, "bn": {"subj": "মোহের পাহাড়", "obj": "আয়ারল্যান্ড প্রজাতন্ত্র"}}
+{"en": {"subj": "City of Arts and Sciences", "obj": "Spain"}, "hi": {"subj": "कला और विज्ञान का शहर", "obj": "स्पेन"}, "bn": {"subj": "শিল্প ও বিজ্ঞান শহর", "obj": "স্পেন"}}
+{"en": {"subj": "Toughsheet Community Stadium", "obj": "United Kingdom"}, "hi": {"subj": "टफशीट सामुदायिक स्टेडियम", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "টাফশিট কমিউনিটি স্টেডিয়াম", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Nişantaşı", "obj": "Turkey"}, "hi": {"subj": "Nisantasi", "obj": "टर्की"}, "bn": {"subj": "নিশানতাসি", "obj": "তুরস্ক"}}
+{"en": {"subj": "Cristo de la Concordia", "obj": "Bolivia"}, "hi": {"subj": "क्रिस्टो डे ला कोनकोर्डिया", "obj": "बोलीविया"}, "bn": {"subj": "ক্রিস্টো দে লা কনকর্ডিয়া", "obj": "বলিভিয়া"}}
+{"en": {"subj": "Arbat Street", "obj": "Russia"}, "hi": {"subj": "अर्बत स्ट्रीट", "obj": "रूस"}, "bn": {"subj": "আরবাত স্ট্রিট", "obj": "রাশিয়া"}}
+{"en": {"subj": "Palazzo Vecchio", "obj": "Italy"}, "hi": {"subj": "पलाज्जो वेच्चियो", "obj": "इटली"}, "bn": {"subj": "পালাজ্জো ভেকিও", "obj": "ইতালি"}}
+{"en": {"subj": "Sigiriya", "obj": "Sri Lanka"}, "hi": {"subj": "Sigiriya", "obj": "श्रीलंका"}, "bn": {"subj": "সিগিরিয়া", "obj": "শ্রীলঙ্কা"}}
+{"en": {"subj": "Niagara Falls", "obj": "Canada"}, "hi": {"subj": "नायग्रा फॉल्स", "obj": "कनाडा"}, "bn": {"subj": "নায়াগ্রা জলপ্রপাত", "obj": "কানাডা"}}
+{"en": {"subj": "Everglades National Park", "obj": "United States of America"}, "hi": {"subj": "एवरग्लेड्स राष्ट्रीय उद्यान", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "এভারগ্লেডস জাতীয় উদ্যান", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Caernarfon Castle", "obj": "United Kingdom"}, "hi": {"subj": "कैर्नारफॉन कैसल", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "কার্নারফন দুর্গ", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Meiji Shrine", "obj": "Japan"}, "hi": {"subj": "मीजी तीर्थस्थल", "obj": "जापान"}, "bn": {"subj": "মেইজি মন্দির", "obj": "জাপান"}}
+{"en": {"subj": "Temple of the Tooth", "obj": "Sri Lanka"}, "hi": {"subj": "दांत का मंदिर", "obj": "श्रीलंका"}, "bn": {"subj": "দাঁতের মন্দির", "obj": "শ্রীলঙ্কা"}}
+{"en": {"subj": "Stourhead", "obj": "United Kingdom"}, "hi": {"subj": "स्टॉरहेड", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "স্টোরহেড", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Basilica of Our Lady of Guadalupe", "obj": "Mexico"}, "hi": {"subj": "बेसिलिका ऑफ़ आवर लेडी ऑफ़ ग्वाडालूप", "obj": "मेक्सिको"}, "bn": {"subj": "গুয়াদালুপের আওয়ার লেডির ব্যাসিলিকা", "obj": "মেক্সিকো"}}
+{"en": {"subj": "Antelope Canyon", "obj": "United States of America"}, "hi": {"subj": "एंटीलोप कैन्यन", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "অ্যান্টিলোপ ক্যানিয়ন", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Grand Canal", "obj": "Italy"}, "hi": {"subj": "महान नहर", "obj": "इटली"}, "bn": {"subj": "গ্র্যান্ড ক্যানাল", "obj": "ইতালি"}}
+{"en": {"subj": "Jardin du Luxembourg", "obj": "France"}, "hi": {"subj": "जार्डिन डु लक्ज़मबर्ग", "obj": "फ्रांस"}, "bn": {"subj": "জার্ডিন ডু লুক্সেমবার্গ", "obj": "ফ্রান্স"}}
+{"en": {"subj": "Montparnasse Tower", "obj": "France"}, "hi": {"subj": "मोंटपर्नासे टॉवर", "obj": "फ्रांस"}, "bn": {"subj": "মন্টপার্নাস টাওয়ার", "obj": "ফ্রান্স"}}
+{"en": {"subj": "Pont Neuf", "obj": "France"}, "hi": {"subj": "पोंट न्यूफ़", "obj": "फ्रांस"}, "bn": {"subj": "পন্ট নিউফ", "obj": "ফ্রান্স"}}
+{"en": {"subj": "Newgrange", "obj": "Republic of Ireland"}, "hi": {"subj": "न्यूग्रेंज", "obj": "आयरलैंड गणराज्य"}, "bn": {"subj": "নিউগ্রেঞ্জ", "obj": "আয়ারল্যান্ড প্রজাতন্ত্র"}}
+{"en": {"subj": "İstiklal Avenue", "obj": "Turkey"}, "hi": {"subj": "इस्तिकलाल एवेन्यू", "obj": "टर्की"}, "bn": {"subj": "ইস্তিকলাল অ্যাভিনিউ", "obj": "তুরস্ক"}}
+{"en": {"subj": "Fatih Sultan Mehmet Bridge", "obj": "Turkey"}, "hi": {"subj": "फ़तिह सुल्तान मेहमत ब्रिज", "obj": "टर्की"}, "bn": {"subj": "ফাতিহ সুলতান মেহমেত সেতু", "obj": "তুরস্ক"}}
+{"en": {"subj": "Sinharaja Forest Reserve", "obj": "Sri Lanka"}, "hi": {"subj": "सिंहराजा वन रिजर्व", "obj": "श्रीलंका"}, "bn": {"subj": "সিংহরাজ বন সংরক্ষণাগার", "obj": "শ্রীলঙ্কা"}}
+{"en": {"subj": "Pashupatinath Temple", "obj": "Nepal"}, "hi": {"subj": "पशुपतिनाथ मंदिर", "obj": "नेपाल"}, "bn": {"subj": "পশুপতিনাথ মন্দির", "obj": "নেপাল"}}
+{"en": {"subj": "Śniardwy", "obj": "Poland"}, "hi": {"subj": "स्नियार्डवी", "obj": "पोलैंड"}, "bn": {"subj": "স্নিয়ার্ডউই", "obj": "পোল্যান্ড"}}
+{"en": {"subj": "Liberty Bell", "obj": "United States of America"}, "hi": {"subj": "लिबर्टी बेल", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "লিবার্টি বেল", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Ancient Agora of Athens", "obj": "Greece"}, "hi": {"subj": "एथेंस का प्राचीन अगोरा", "obj": "ग्रीस"}, "bn": {"subj": "এথেন্সের প্রাচীন আগোরা", "obj": "গ্রীস"}}
+{"en": {"subj": "Kazan Cathedral", "obj": "Russia"}, "hi": {"subj": "कज़ान कैथेड्रल", "obj": "रूस"}, "bn": {"subj": "কাজান ক্যাথেড্রাল", "obj": "রাশিয়া"}}
+{"en": {"subj": "Omonoia Square", "obj": "Greece"}, "hi": {"subj": "ओमोनोइया स्क्वायर", "obj": "ग्रीस"}, "bn": {"subj": "ওমোনিয়া স্কয়ার", "obj": "গ্রীস"}}
+{"en": {"subj": "Meteor Crater", "obj": "United States of America"}, "hi": {"subj": "उल्का क्रेटर", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "উল্কা গর্ত", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Gyeongbokgung", "obj": "South Korea"}, "hi": {"subj": "Gyeongbokgung", "obj": "दक्षिण कोरिया"}, "bn": {"subj": "গিয়ংবোকগাং", "obj": "দক্ষিণ কোরিয়া"}}
+{"en": {"subj": "Dune of Pilat", "obj": "France"}, "hi": {"subj": "पिलाट का टीला", "obj": "फ्रांस"}, "bn": {"subj": "পিলাতের টিলা", "obj": "ফ্রান্স"}}
+{"en": {"subj": "Sutton Hoo", "obj": "United Kingdom"}, "hi": {"subj": "सटन हू", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "সাটন হু", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Grand Bazaar", "obj": "Turkey"}, "hi": {"subj": "भव्य बाज़ार", "obj": "टर्की"}, "bn": {"subj": "গ্র্যান্ড বাজার", "obj": "তুরস্ক"}}
+{"en": {"subj": "Yenidze", "obj": "Germany"}, "hi": {"subj": "येनिद्ज़े", "obj": "जर्मनी"}, "bn": {"subj": "ইয়েনিদজে", "obj": "জার্মানি"}}
+{"en": {"subj": "Tanah Lot", "obj": "Indonesia"}, "hi": {"subj": "तनाह लोट", "obj": "इंडोनेशिया"}, "bn": {"subj": "তানাহ লট", "obj": "ইন্দোনেশিয়া"}}
+{"en": {"subj": "Seven Sisters", "obj": "Russia"}, "hi": {"subj": "सात बहनें", "obj": "रूस"}, "bn": {"subj": "সেভেন সিস্টার্স", "obj": "রাশিয়া"}}
+{"en": {"subj": "Chapultepec", "obj": "Mexico"}, "hi": {"subj": "चापुलटेपेक", "obj": "मेक्सिको"}, "bn": {"subj": "চ্যাপুল্টেপেক", "obj": "মেক্সিকো"}}
+{"en": {"subj": "Tian Tan Buddha", "obj": "People's Republic of China"}, "hi": {"subj": "तियान तान बुद्ध", "obj": "चीनी जनवादी गणराज्य"}, "bn": {"subj": "তিয়ান তান বুদ্ধ", "obj": "গণপ্রজাতন্ত্রী চীন"}}
+{"en": {"subj": "Fountains Abbey", "obj": "United Kingdom"}, "hi": {"subj": "फाउंटेन एबे", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "ফাউন্টেন অ্যাবে", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Ani", "obj": "Turkey"}, "hi": {"subj": "अणि", "obj": "टर्की"}, "bn": {"subj": "আনি", "obj": "তুরস্ক"}}
+{"en": {"subj": "GUM", "obj": "Russia"}, "hi": {"subj": "गम", "obj": "रूस"}, "bn": {"subj": "আঠা", "obj": "রাশিয়া"}}
+{"en": {"subj": "Basilica di San Nicola", "obj": "Italy"}, "hi": {"subj": "बेसिलिका डि सैन निकोला", "obj": "इटली"}, "bn": {"subj": "সান নিকোলার বাসিলিকা", "obj": "ইতালি"}}
+{"en": {"subj": "Coburg Fortress", "obj": "Germany"}, "hi": {"subj": "कोबर्ग किला", "obj": "जर्मनी"}, "bn": {"subj": "কোবার্গ দুর্গ", "obj": "জার্মানি"}}
+{"en": {"subj": "Khabarovsk-1", "obj": "Russia"}, "hi": {"subj": "खाबरोवस्क-1", "obj": "रूस"}, "bn": {"subj": "খবরোভস্ক-১", "obj": "রাশিয়া"}}
+{"en": {"subj": "Divriği Great Mosque and Hospital", "obj": "Turkey"}, "hi": {"subj": "Divriği महान मस्जिद और अस्पताल", "obj": "टर्की"}, "bn": {"subj": "Divriği গ্রেট মসজিদ এবং হাসপাতাল", "obj": "তুরস্ক"}}
+{"en": {"subj": "Mnajdra", "obj": "Malta"}, "hi": {"subj": "मनजद्रा", "obj": "माल्टा"}, "bn": {"subj": "মনাজদ্রা", "obj": "মাল্টা"}}
+{"en": {"subj": "Silesian Stadium", "obj": "Poland"}, "hi": {"subj": "सिलेसियन स्टेडियम", "obj": "पोलैंड"}, "bn": {"subj": "সাইলেসিয়ান স্টেডিয়াম", "obj": "পোল্যান্ড"}}
+{"en": {"subj": "Old Town of Lijiang", "obj": "People's Republic of China"}, "hi": {"subj": "लिजिआंग का पुराना शहर", "obj": "चीनी जनवादी गणराज्य"}, "bn": {"subj": "লিজিয়াংয়ের পুরাতন শহর", "obj": "গণপ্রজাতন্ত্রী চীন"}}
+{"en": {"subj": "Brighton Community Stadium", "obj": "United Kingdom"}, "hi": {"subj": "ब्राइटन सामुदायिक स्टेडियम", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "ব্রাইটন কমিউনিটি স্টেডিয়াম", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Portman Road", "obj": "United Kingdom"}, "hi": {"subj": "पोर्टमैन रोड", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "পোর্টম্যান রোড", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Naples National Archaeological Museum", "obj": "Italy"}, "hi": {"subj": "नेपल्स राष्ट्रीय पुरातत्व संग्रहालय", "obj": "इटली"}, "bn": {"subj": "নেপলস জাতীয় প্রত্নতাত্ত্বিক জাদুঘর", "obj": "ইতালি"}}
+{"en": {"subj": "Verona Arena", "obj": "Italy"}, "hi": {"subj": "वेरोना एरिना", "obj": "इटली"}, "bn": {"subj": "ভেরোনা এরিনা", "obj": "ইতালি"}}
+{"en": {"subj": "place Vendôme", "obj": "France"}, "hi": {"subj": "जगह वेंडोमे", "obj": "फ्रांस"}, "bn": {"subj": "ভেন্ডোম স্থান", "obj": "ফ্রান্স"}}
+{"en": {"subj": "Şehzade Mosque", "obj": "Turkey"}, "hi": {"subj": "शहजादे मस्जिद", "obj": "टर्की"}, "bn": {"subj": "শাহজাদা মসজিদ", "obj": "তুরস্ক"}}
+{"en": {"subj": "National Garden of Athens", "obj": "Greece"}, "hi": {"subj": "एथेंस का राष्ट्रीय उद्यान", "obj": "ग्रीस"}, "bn": {"subj": "এথেন্সের জাতীয় উদ্যান", "obj": "গ্রীস"}}
+{"en": {"subj": "Băile Herculane", "obj": "Romania"}, "hi": {"subj": "बाइल हरकुलेन", "obj": "रोमानिया"}, "bn": {"subj": "বেইল হারকিউলেন", "obj": "রোমানিয়া"}}
+{"en": {"subj": "Kolomenskoye", "obj": "Russia"}, "hi": {"subj": "कोलोमेन्स्कॉय", "obj": "रूस"}, "bn": {"subj": "কোলোমেনস্কয়", "obj": "রাশিয়া"}}
+{"en": {"subj": "Buziaș", "obj": "Romania"}, "hi": {"subj": "Buzias", "obj": "रोमानिया"}, "bn": {"subj": "বুজিয়াস", "obj": "রোমানিয়া"}}
+{"en": {"subj": "Imbros", "obj": "Turkey"}, "hi": {"subj": "इम्ब्रोस", "obj": "टर्की"}, "bn": {"subj": "ইমব্রোস", "obj": "তুরস্ক"}}
+{"en": {"subj": "Spice Bazaar", "obj": "Turkey"}, "hi": {"subj": "मसाला बाज़ार", "obj": "टर्की"}, "bn": {"subj": "স্পাইস বাজার", "obj": "তুরস্ক"}}
+{"en": {"subj": "Rysy", "obj": "Poland"}, "hi": {"subj": "रीसी", "obj": "पोलैंड"}, "bn": {"subj": "রাইসি", "obj": "পোল্যান্ড"}}
+{"en": {"subj": "Rysy", "obj": "Slovakia"}, "hi": {"subj": "रीसी", "obj": "स्लोवाकिया"}, "bn": {"subj": "রাইসি", "obj": "স্লোভাকিয়া"}}
+{"en": {"subj": "Kaufhaus des Westens", "obj": "Germany"}, "hi": {"subj": "Kaufhaus des Westens", "obj": "जर्मनी"}, "bn": {"subj": "কাউফাউস ডেস ওয়েস্টেন্স", "obj": "জার্মানি"}}
+{"en": {"subj": "Danevirke", "obj": "Germany"}, "hi": {"subj": "डेनविर्के", "obj": "जर्मनी"}, "bn": {"subj": "ড্যানেভির্কে", "obj": "জার্মানি"}}
+{"en": {"subj": "High Tatras", "obj": "Poland"}, "hi": {"subj": "हाई टाट्रास", "obj": "पोलैंड"}, "bn": {"subj": "হাই টাট্রাস", "obj": "পোল্যান্ড"}}
+{"en": {"subj": "High Tatras", "obj": "Slovakia"}, "hi": {"subj": "हाई टाट्रास", "obj": "स्लोवाकिया"}, "bn": {"subj": "হাই টাট্রাস", "obj": "স্লোভাকিয়া"}}
+{"en": {"subj": "BMW Welt", "obj": "Germany"}, "hi": {"subj": "बीएमडब्ल्यू वेल्ट", "obj": "जर्मनी"}, "bn": {"subj": "বিএমডব্লিউ ওয়েল্ট", "obj": "জার্মানি"}}
+{"en": {"subj": "Gripsholm Castle", "obj": "Sweden"}, "hi": {"subj": "ग्रिप्सहोम कैसल", "obj": "स्वीडन"}, "bn": {"subj": "গ্রিপশোম দুর্গ", "obj": "সুইডেন"}}
+{"en": {"subj": "Zolotoy Rog", "obj": "Russia"}, "hi": {"subj": "ज़ोलोटॉय रोग", "obj": "रूस"}, "bn": {"subj": "জোলোটয় রোগ", "obj": "রাশিয়া"}}
+{"en": {"subj": "Maya Ruins of Tulum", "obj": "Mexico"}, "hi": {"subj": "टुलुम के माया खंडहर", "obj": "मेक्सिको"}, "bn": {"subj": "তুলুমের মায়া ধ্বংসাবশেষ", "obj": "মেক্সিকো"}}
+{"en": {"subj": "Cleopatra's Needle", "obj": "United Kingdom"}, "hi": {"subj": "क्लियोपेट्रा की सुई", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "ক্লিওপেট্রার সূঁচ", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Prague Astronomical Clock", "obj": "Czech Republic"}, "hi": {"subj": "प्राग खगोल घड़ी", "obj": "चेक रिपब्लिक"}, "bn": {"subj": "প্রাগ জ্যোতির্বিদ্যা ঘড়ি", "obj": "চেক প্রজাতন্ত্র"}}
+{"en": {"subj": "avenue Montaigne", "obj": "France"}, "hi": {"subj": "एवेन्यू मोंटेन", "obj": "फ्रांस"}, "bn": {"subj": "অ্যাভিনিউ মন্টেইন", "obj": "ফ্রান্স"}}
+{"en": {"subj": "Peter and Paul Cathedral", "obj": "Russia"}, "hi": {"subj": "पीटर और पॉल कैथेड्रल", "obj": "रूस"}, "bn": {"subj": "পিটার এবং পল ক্যাথেড্রাল", "obj": "রাশিয়া"}}
+{"en": {"subj": "Hagia Irene", "obj": "Turkey"}, "hi": {"subj": "हागिया आइरीन", "obj": "टर्की"}, "bn": {"subj": "হাগিয়া আইরিন", "obj": "তুরস্ক"}}
+{"en": {"subj": "Helsinki Cathedral", "obj": "Finland"}, "hi": {"subj": "हेलसिंकी कैथेड्रल", "obj": "फिनलैंड"}, "bn": {"subj": "হেলসিঙ্কি ক্যাথেড্রাল", "obj": "ফিনল্যান্ড"}}
+{"en": {"subj": "Library of Celsus", "obj": "Turkey"}, "hi": {"subj": "सेल्सस की लाइब्रेरी", "obj": "टर्की"}, "bn": {"subj": "সেলসাসের লাইব্রেরি", "obj": "তুরস্ক"}}
+{"en": {"subj": "Dormition Cathedral", "obj": "Russia"}, "hi": {"subj": "डोर्मिशन कैथेड्रल", "obj": "रूस"}, "bn": {"subj": "ডরমিশন ক্যাথেড্রাল", "obj": "রাশিয়া"}}
+{"en": {"subj": "Stockholm Palace", "obj": "Sweden"}, "hi": {"subj": "स्टॉकहोम पैलेस", "obj": "स्वीडन"}, "bn": {"subj": "স্টকহোম প্রাসাদ", "obj": "সুইডেন"}}
+{"en": {"subj": "Singapore Flyer", "obj": "Singapore"}, "hi": {"subj": "सिंगापुर जाने वाले हवाई यात्री", "obj": "सिंगापुर"}, "bn": {"subj": "সিঙ্গাপুর ফ্লায়ার", "obj": "সিঙ্গাপুর"}}
+{"en": {"subj": "Atakule", "obj": "Turkey"}, "hi": {"subj": "अताकुले", "obj": "टर्की"}, "bn": {"subj": "আতাকুলে", "obj": "তুরস্ক"}}
+{"en": {"subj": "Atherton Tableland", "obj": "Australia"}, "hi": {"subj": "एथर्टन टेबललैंड", "obj": "ऑस्ट्रेलिया"}, "bn": {"subj": "আথারটন টেবিলল্যান্ড", "obj": "অস্ট্রেলিয়া"}}
+{"en": {"subj": "Royal Castle in Warsaw", "obj": "Poland"}, "hi": {"subj": "वारसॉ में शाही महल", "obj": "पोलैंड"}, "bn": {"subj": "ওয়ারশ-এর রাজকীয় দুর্গ", "obj": "পোল্যান্ড"}}
+{"en": {"subj": "Fatih Istanbul Mosque", "obj": "Turkey"}, "hi": {"subj": "फ़तिह इस्तांबुल मस्जिद", "obj": "टर्की"}, "bn": {"subj": "ফাতিহ ইস্তাম্বুল মসজিদ", "obj": "তুরস্ক"}}
+{"en": {"subj": "Stirling Castle", "obj": "United Kingdom"}, "hi": {"subj": "स्टर्लिंग कैसल", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "স্টার্লিং দুর্গ", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Beylerbeyi Palace", "obj": "Turkey"}, "hi": {"subj": "बेयेलरबेई पैलेस", "obj": "टर्की"}, "bn": {"subj": "বেইলারবেই প্রাসাদ", "obj": "তুরস্ক"}}
+{"en": {"subj": "National Flag Memorial", "obj": "Argentina"}, "hi": {"subj": "राष्ट्रीय ध्वज स्मारक", "obj": "अर्जेंटीना"}, "bn": {"subj": "জাতীয় পতাকা স্মারক", "obj": "আর্জেন্টিনা"}}
+{"en": {"subj": "Balboa Park", "obj": "United States of America"}, "hi": {"subj": "बाल्बोआ पार्क", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "বালবোয়া পার্ক", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Basilica of Our Lady of the Pillar", "obj": "Spain"}, "hi": {"subj": "बेसिलिका ऑफ़ आवर लेडी ऑफ़ द पिल्लर", "obj": "स्पेन"}, "bn": {"subj": "আওয়ার লেডি অফ দ্য পিলারের ব্যাসিলিকা", "obj": "স্পেন"}}
+{"en": {"subj": "Mamayev Kurgan", "obj": "Russia"}, "hi": {"subj": "मामायेव कुरगन", "obj": "रूस"}, "bn": {"subj": "মামায়েভ কুরগান", "obj": "রাশিয়া"}}
+{"en": {"subj": "Santa Maria sopra Minerva", "obj": "Italy"}, "hi": {"subj": "सांता मारिया सोपरा मिनर्वा", "obj": "इटली"}, "bn": {"subj": "সান্তা মারিয়া সোপ্রা মিনার্ভা", "obj": "ইতালি"}}
+{"en": {"subj": "Tokyo Disneyland", "obj": "Japan"}, "hi": {"subj": "टोक्यो डिज़्नीलैंड", "obj": "जापान"}, "bn": {"subj": "টোকিও ডিজনিল্যান্ড", "obj": "জাপান"}}
+{"en": {"subj": "White House", "obj": "Russia"}, "hi": {"subj": "सफेद घर", "obj": "रूस"}, "bn": {"subj": "হোয়াইট হাউস", "obj": "রাশিয়া"}}
+{"en": {"subj": "Spanish Steps", "obj": "Italy"}, "hi": {"subj": "स्पैनिश स्टेप्स", "obj": "इटली"}, "bn": {"subj": "স্প্যানিশ স্টেপস", "obj": "ইতালি"}}
+{"en": {"subj": "Maiden's Tower", "obj": "Turkey"}, "hi": {"subj": "मेडन के टॉवर", "obj": "टर्की"}, "bn": {"subj": "মেইডেনস টাওয়ার", "obj": "তুরস্ক"}}
+{"en": {"subj": "Uppsala Cathedral", "obj": "Sweden"}, "hi": {"subj": "उप्साला कैथेड्रल", "obj": "स्वीडन"}, "bn": {"subj": "উপসালা ক্যাথেড্রাল", "obj": "সুইডেন"}}
+{"en": {"subj": "Beyazıt Tower", "obj": "Turkey"}, "hi": {"subj": "बेयाज़ित टॉवर", "obj": "टर्की"}, "bn": {"subj": "বেয়াজিট টাওয়ার", "obj": "তুরস্ক"}}
+{"en": {"subj": "Exhibition of achievements of national economy", "obj": "Russia"}, "hi": {"subj": "राष्ट्रीय अर्थव्यवस्था की उपलब्धियों की प्रदर्शनी", "obj": "रूस"}, "bn": {"subj": "জাতীয় অর্থনীতির অর্জনের প্রদর্শনী", "obj": "রাশিয়া"}}
+{"en": {"subj": "Old Faithful", "obj": "United States of America"}, "hi": {"subj": "पुराने वफादार", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "ওল্ড ফেইথফুল", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Big Sur", "obj": "United States of America"}, "hi": {"subj": "बिग सुर", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "বিগ সুর", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Varnhem Abbey", "obj": "Sweden"}, "hi": {"subj": "वर्नहेम एबे", "obj": "स्वीडन"}, "bn": {"subj": "ভার্নহেম অ্যাবে", "obj": "সুইডেন"}}
+{"en": {"subj": "Hollywood Boulevard", "obj": "United States of America"}, "hi": {"subj": "हॉलीवुड बुलेवार्ड", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "হলিউড বুলেভার্ড", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Trump Tower", "obj": "United States of America"}, "hi": {"subj": "ट्रम्प टॉवर", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "ট্রাম্প টাওয়ার", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Blackpool Tower", "obj": "United Kingdom"}, "hi": {"subj": "ब्लैकपूल टॉवर", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "ব্ল্যাকপুল টাওয়ার", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "High Roller", "obj": "United States of America"}, "hi": {"subj": "हाई रोलर", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "উচ্চ রোলার", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Alexander Column", "obj": "Russia"}, "hi": {"subj": "अलेक्जेंडर कॉलम", "obj": "रूस"}, "bn": {"subj": "আলেকজান্ডার কলাম", "obj": "রাশিয়া"}}
+{"en": {"subj": "New Mosque", "obj": "Turkey"}, "hi": {"subj": "नई मस्जिद", "obj": "टर्की"}, "bn": {"subj": "নতুন মসজিদ", "obj": "তুরস্ক"}}
+{"en": {"subj": "Yıldız Palace", "obj": "Turkey"}, "hi": {"subj": "यिल्डिज़ पैलेस", "obj": "टर्की"}, "bn": {"subj": "ইল্ডিজ প্রাসাদ", "obj": "তুরস্ক"}}
+{"en": {"subj": "Urquhart Castle", "obj": "United Kingdom"}, "hi": {"subj": "उर्कहार्ट कैसल", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "উরকুহার্ট দুর্গ", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Cathedral of the Archangel", "obj": "Russia"}, "hi": {"subj": "आर्केंजेल कैथेड्रल", "obj": "रूस"}, "bn": {"subj": "প্রধান দেবদূতের ক্যাথেড্রাল", "obj": "রাশিয়া"}}
+{"en": {"subj": "Uludağ", "obj": "Turkey"}, "hi": {"subj": "Uludag", "obj": "टर्की"}, "bn": {"subj": "উলুদাগ", "obj": "তুরস্ক"}}
+{"en": {"subj": "Lombard Street", "obj": "United States of America"}, "hi": {"subj": "लोम्बार्ड स्ट्रीट", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "লম্বার্ড স্ট্রিট", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Vulci", "obj": "Italy"}, "hi": {"subj": "वुलसी", "obj": "इटली"}, "bn": {"subj": "ভালসি", "obj": "ইতালি"}}
+{"en": {"subj": "Läckö Castle", "obj": "Sweden"}, "hi": {"subj": "लैको कैसल", "obj": "स्वीडन"}, "bn": {"subj": "ল্যাকো দুর্গ", "obj": "সুইডেন"}}
+{"en": {"subj": "Tabernas Desert", "obj": "Spain"}, "hi": {"subj": "तबर्नस रेगिस्तान", "obj": "स्पेन"}, "bn": {"subj": "ট্যাবারনাস মরুভূমি", "obj": "স্পেন"}}
+{"en": {"subj": "Warwick Castle", "obj": "United Kingdom"}, "hi": {"subj": "वारविक कैसल", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "ওয়ারউইক দুর্গ", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Alaçatı", "obj": "Turkey"}, "hi": {"subj": "अलाकाटी", "obj": "टर्की"}, "bn": {"subj": "আলাকাতি", "obj": "তুরস্ক"}}
+{"en": {"subj": "Diamond Head", "obj": "United States of America"}, "hi": {"subj": "डायमंड हेड", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "ডায়মন্ড হেড", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Alexander Nevsky Lavra", "obj": "Russia"}, "hi": {"subj": "अलेक्जेंडर नेवस्की लावरा", "obj": "रूस"}, "bn": {"subj": "আলেকজান্ডার নেভস্কি লাভরা", "obj": "রাশিয়া"}}
+{"en": {"subj": "Torre Latinoamericana", "obj": "Mexico"}, "hi": {"subj": "टोरे लैटिनोअमेरिकाना", "obj": "मेक्सिको"}, "bn": {"subj": "টরে ল্যাটিনোআমেরিকানা", "obj": "মেক্সিকো"}}
+{"en": {"subj": "Nemrut", "obj": "Turkey"}, "hi": {"subj": "नेम्रुट", "obj": "टर्की"}, "bn": {"subj": "নেমরুত", "obj": "তুরস্ক"}}
+{"en": {"subj": "Aqueduct of Valens", "obj": "Turkey"}, "hi": {"subj": "वैलेंस का एक्वाडक्ट", "obj": "टर्की"}, "bn": {"subj": "ভ্যালেন্সের জলনালী", "obj": "তুরস্ক"}}
+{"en": {"subj": "Eyüp Sultan Mosque", "obj": "Turkey"}, "hi": {"subj": "एयूप सुल्तान मस्जिद", "obj": "टर्की"}, "bn": {"subj": "আইয়ুব সুলতান মসজিদ", "obj": "তুরস্ক"}}
+{"en": {"subj": "Petite France", "obj": "France"}, "hi": {"subj": "पेटिट फ़्रांस", "obj": "फ्रांस"}, "bn": {"subj": "পেটাইট ফ্রান্স", "obj": "ফ্রান্স"}}
+{"en": {"subj": "Menshikov Palace (Saint Petersburg)", "obj": "Russia"}, "hi": {"subj": "मेन्शिकोव पैलेस (सेंट पीटर्सबर्ग)", "obj": "रूस"}, "bn": {"subj": "মেনশিকভ প্রাসাদ (সেন্ট পিটার্সবার্গ)", "obj": "রাশিয়া"}}
+{"en": {"subj": "Yamunotri", "obj": "India"}, "hi": {"subj": "यमुनोत्री", "obj": "भारत"}, "bn": {"subj": "যমুনোত্রী", "obj": "ভারত"}}
+{"en": {"subj": "Cabo San Lucas", "obj": "Mexico"}, "hi": {"subj": "काबो सान लुकास", "obj": "मेक्सिको"}, "bn": {"subj": "কাবো সান লুকাস", "obj": "মেক্সিকো"}}
+{"en": {"subj": "Camden Market", "obj": "United Kingdom"}, "hi": {"subj": "कैमडेन बाजार", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "ক্যামডেন মার্কেট", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Murtala Muhammed International Airport", "obj": "Nigeria"}, "hi": {"subj": "मुर्तला मुहम्मद अंतर्राष्ट्रीय हवाई अड्डा", "obj": "नाइजीरिया"}, "bn": {"subj": "মুরতালা মুহাম্মদ আন্তর্জাতিক বিমানবন্দর", "obj": "নাইজেরিয়া"}}
+{"en": {"subj": "Wat Phra Kaeo", "obj": "Thailand"}, "hi": {"subj": "वाट फ्रा काओ", "obj": "थाईलैंड"}, "bn": {"subj": "ওয়াট ফ্রা কায়ো", "obj": "থাইল্যান্ড"}}
+{"en": {"subj": "Spodek", "obj": "Poland"}, "hi": {"subj": "स्पोडेक", "obj": "पोलैंड"}, "bn": {"subj": "স্পোডেক", "obj": "পোল্যান্ড"}}
+{"en": {"subj": "Suzdal Kremlin", "obj": "Russia"}, "hi": {"subj": "सुजदाल क्रेमलिन", "obj": "रूस"}, "bn": {"subj": "সুজদাল ক্রেমলিন", "obj": "রাশিয়া"}}
+{"en": {"subj": "Chatuchak Weekend Market", "obj": "Thailand"}, "hi": {"subj": "चतुचक सप्ताहांत बाजार", "obj": "थाईलैंड"}, "bn": {"subj": "চাতুচাক সপ্তাহান্তের বাজার", "obj": "থাইল্যান্ড"}}
+{"en": {"subj": "Western Tatras", "obj": "Poland"}, "hi": {"subj": "पश्चिमी टाट्रास", "obj": "पोलैंड"}, "bn": {"subj": "পশ্চিমা তাত্রা", "obj": "পোল্যান্ড"}}
+{"en": {"subj": "Sukiennice", "obj": "Poland"}, "hi": {"subj": "सुकीएन्निसे", "obj": "पोलैंड"}, "bn": {"subj": "সুকিয়েনিস", "obj": "পোল্যান্ড"}}
+{"en": {"subj": "National Museum of China", "obj": "People's Republic of China"}, "hi": {"subj": "चीन का राष्ट्रीय संग्रहालय", "obj": "चीनी जनवादी गणराज्य"}, "bn": {"subj": "চীনের জাতীয় জাদুঘর", "obj": "গণপ্রজাতন্ত্রী চীন"}}
+{"en": {"subj": "Nabokov House", "obj": "Russia"}, "hi": {"subj": "नाबोकोव हाउस", "obj": "रूस"}, "bn": {"subj": "নাবোকভ হাউস", "obj": "রাশিয়া"}}
+{"en": {"subj": "Bodrum Castle", "obj": "Turkey"}, "hi": {"subj": "बोडरम कैसल", "obj": "टर्की"}, "bn": {"subj": "বোড্রাম দুর্গ", "obj": "তুরস্ক"}}
+{"en": {"subj": "Sukur", "obj": "Nigeria"}, "hi": {"subj": "सुकुर", "obj": "नाइजीरिया"}, "bn": {"subj": "সুকুর", "obj": "নাইজেরিয়া"}}
+{"en": {"subj": "Conch Republic", "obj": "United States of America"}, "hi": {"subj": "शंख गणराज्य", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "শঙ্খ প্রজাতন্ত্র", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "El Retiro Park", "obj": "Spain"}, "hi": {"subj": "एल रेटिरो पार्क", "obj": "स्पेन"}, "bn": {"subj": "এল রেটিরো পার্ক", "obj": "স্পেন"}}
+{"en": {"subj": "National September 11 Memorial & Museum", "obj": "United States of America"}, "hi": {"subj": "राष्ट्रीय 11 सितम्बर स्मारक एवं संग्रहालय", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "জাতীয় ১১ সেপ্টেম্বর স্মৃতিসৌধ ও জাদুঘর", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Rüstem Pasha Mosque", "obj": "Turkey"}, "hi": {"subj": "रुस्तम पाशा मस्जिद", "obj": "टर्की"}, "bn": {"subj": "রুস্তেম পাশা মসজিদ", "obj": "তুরস্ক"}}
+{"en": {"subj": "The Cloisters", "obj": "United States of America"}, "hi": {"subj": "द क्लोइस्टर्स", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "ক্লোইস্টার্স", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Rocky Steps", "obj": "United States of America"}, "hi": {"subj": "पथरीली सीढ़ियाँ", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "রকি স্টেপস", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Solovetsky Monastery", "obj": "Russia"}, "hi": {"subj": "सोलोवेत्स्की मठ", "obj": "रूस"}, "bn": {"subj": "সলোভেটস্কি মঠ", "obj": "রাশিয়া"}}
+{"en": {"subj": "Little Hagia Sophia", "obj": "Turkey"}, "hi": {"subj": "छोटा हागिया सोफिया", "obj": "टर्की"}, "bn": {"subj": "ছোট্ট হাগিয়া সোফিয়া", "obj": "তুরস্ক"}}
+{"en": {"subj": "Stadium MK", "obj": "United Kingdom"}, "hi": {"subj": "स्टेडियम एमके", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "স্টেডিয়াম এমকে", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Crimean Trolleybus", "obj": "Russia"}, "hi": {"subj": "क्रीमियन ट्रॉलीबस", "obj": "रूस"}, "bn": {"subj": "ক্রিমিয়ান ট্রলিবাস", "obj": "রাশিয়া"}}
+{"en": {"subj": "Brick Lane", "obj": "United Kingdom"}, "hi": {"subj": "ब्रिक लेन", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "ব্রিক লেন", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Saadiyat Island", "obj": "United Arab Emirates"}, "hi": {"subj": "सादियात द्वीप", "obj": "संयुक्त अरब अमीरात"}, "bn": {"subj": "সাদিয়াত দ্বীপ", "obj": "সংযুক্ত আরব আমিরাত"}}
+{"en": {"subj": "John Rylands Library", "obj": "United Kingdom"}, "hi": {"subj": "जॉन रायलैंड्स लाइब्रेरी", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "জন রাইল্যান্ডস লাইব্রেরি", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Linköping Cathedral", "obj": "Sweden"}, "hi": {"subj": "लिंकोपिंग कैथेड्रल", "obj": "स्वीडन"}, "bn": {"subj": "লিংকোপিং ক্যাথেড্রাল", "obj": "সুইডেন"}}
+{"en": {"subj": "Kalmar Cathedral", "obj": "Sweden"}, "hi": {"subj": "काल्मार कैथेड्रल", "obj": "स्वीडन"}, "bn": {"subj": "কালমার ক্যাথেড্রাল", "obj": "সুইডেন"}}
+{"en": {"subj": "Strängnäs Cathedral", "obj": "Sweden"}, "hi": {"subj": "स्ट्रांगनास कैथेड्रल", "obj": "स्वीडन"}, "bn": {"subj": "স্ট্র্যাংনাস ক্যাথেড্রাল", "obj": "সুইডেন"}}
+{"en": {"subj": "Column of Constantine", "obj": "Turkey"}, "hi": {"subj": "कॉन्स्टैंटाइन का स्तंभ", "obj": "टर्की"}, "bn": {"subj": "কনস্টানটাইনের স্তম্ভ", "obj": "তুরস্ক"}}
+{"en": {"subj": "Jebel Hafeet", "obj": "United Arab Emirates"}, "hi": {"subj": "जेबेल हफ़ीत", "obj": "संयुक्त अरब अमीरात"}, "bn": {"subj": "জেবেল হাফীত", "obj": "সংযুক্ত আরব আমিরাত"}}
+{"en": {"subj": "Kailasa Temple, Ellora", "obj": "India"}, "hi": {"subj": "कैलासा मंदिर, एलोरा", "obj": "भारत"}, "bn": {"subj": "কৈলাস মন্দির, ইলোরা", "obj": "ভারত"}}
+{"en": {"subj": "Museum of the City of New York", "obj": "United States of America"}, "hi": {"subj": "न्यूयॉर्क शहर का संग्रहालय", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "নিউ ইয়র্ক শহরের জাদুঘর", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Fisherman's Wharf", "obj": "United States of America"}, "hi": {"subj": "मछुआरों का घाट", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "ফিশারম্যানস ঘাট", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Senate Square", "obj": "Finland"}, "hi": {"subj": "सीनेट स्क्वायर", "obj": "फिनलैंड"}, "bn": {"subj": "সিনেট স্কয়ার", "obj": "ফিনল্যান্ড"}}
+{"en": {"subj": "Lake Eğirdir", "obj": "Turkey"}, "hi": {"subj": "एगिर्दिर झील", "obj": "टर्की"}, "bn": {"subj": "লেক এগিরদির", "obj": "তুরস্ক"}}
+{"en": {"subj": "St Martin-in-the-Fields, Westminster", "obj": "United Kingdom"}, "hi": {"subj": "सेंट मार्टिन-इन-द-फील्ड्स, वेस्टमिंस्टर", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "সেন্ট মার্টিন-ইন-দ্য-ফিল্ডস, ওয়েস্টমিনস্টার", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Rosa Khutor Alpine Resort", "obj": "Russia"}, "hi": {"subj": "रोजा खुटोर अल्पाइन रिज़ॉर्ट", "obj": "रूस"}, "bn": {"subj": "রোজা খুটোর আলপাইন রিসোর্ট", "obj": "রাশিয়া"}}
+{"en": {"subj": "Ölüdeniz", "obj": "Turkey"}, "hi": {"subj": "Oludeniz", "obj": "टर्की"}, "bn": {"subj": "ওলুডেনিজ", "obj": "তুরস্ক"}}
+{"en": {"subj": "Somerset House", "obj": "United Kingdom"}, "hi": {"subj": "समरसेट हाउस", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "সমারসেট হাউস", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Zócalo", "obj": "Mexico"}, "hi": {"subj": "Zocalo", "obj": "मेक्सिको"}, "bn": {"subj": "জোকালো", "obj": "মেক্সিকো"}}
+{"en": {"subj": "Great Smoky Mountains", "obj": "United States of America"}, "hi": {"subj": "ग्रेट स्मोकी पर्वत", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "গ্রেট স্মোকি পর্বতমালা", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Esplanadi park", "obj": "Finland"}, "hi": {"subj": "एस्पलानाडी पार्क", "obj": "फिनलैंड"}, "bn": {"subj": "এসপ্লানাদি পার্ক", "obj": "ফিনল্যান্ড"}}
+{"en": {"subj": "Grand Kremlin Palace", "obj": "Russia"}, "hi": {"subj": "ग्रैंड क्रेमलिन पैलेस", "obj": "रूस"}, "bn": {"subj": "গ্র্যান্ড ক্রেমলিন প্রাসাদ", "obj": "রাশিয়া"}}
+{"en": {"subj": "Roque Nublo", "obj": "Spain"}, "hi": {"subj": "रोके नुब्लो", "obj": "स्पेन"}, "bn": {"subj": "রোক নুবলো", "obj": "স্পেন"}}
+{"en": {"subj": "Uppsala Castle", "obj": "Sweden"}, "hi": {"subj": "उप्साला कैसल", "obj": "स्वीडन"}, "bn": {"subj": "উপসালা দুর্গ", "obj": "সুইডেন"}}
+{"en": {"subj": "Jurong Bird Park", "obj": "Singapore"}, "hi": {"subj": "जुरोंग बर्ड पार्क", "obj": "सिंगापुर"}, "bn": {"subj": "জুরং বার্ড পার্ক", "obj": "সিঙ্গাপুর"}}
+{"en": {"subj": "Borgholm Castle", "obj": "Sweden"}, "hi": {"subj": "बोरगहोम कैसल", "obj": "स्वीडन"}, "bn": {"subj": "বোর্গহোম দুর্গ", "obj": "সুইডেন"}}
+{"en": {"subj": "Royal Armoury", "obj": "Sweden"}, "hi": {"subj": "शाही शस्त्रागार", "obj": "स्वीडन"}, "bn": {"subj": "রাজকীয় অস্ত্রাগার", "obj": "সুইডেন"}}
+{"en": {"subj": "Gammelstad Church Town", "obj": "Sweden"}, "hi": {"subj": "गैमेलस्टैड चर्च टाउन", "obj": "स्वीडन"}, "bn": {"subj": "গ্যামেলস্টাড চার্চ টাউন", "obj": "সুইডেন"}}
+{"en": {"subj": "Vadstena Castle", "obj": "Sweden"}, "hi": {"subj": "वडस्टेना कैसल", "obj": "स्वीडन"}, "bn": {"subj": "ভাদস্টেনা দুর্গ", "obj": "সুইডেন"}}
+{"en": {"subj": "Nyköping Castle", "obj": "Sweden"}, "hi": {"subj": "न्यकोपिंग कैसल", "obj": "स्वीडन"}, "bn": {"subj": "নাইকোপিং দুর্গ", "obj": "সুইডেন"}}
+{"en": {"subj": "Malmö Castle", "obj": "Sweden"}, "hi": {"subj": "माल्मो कैसल", "obj": "स्वीडन"}, "bn": {"subj": "মালমো দুর্গ", "obj": "সুইডেন"}}
+{"en": {"subj": "Royal Gorge Bridge", "obj": "United States of America"}, "hi": {"subj": "रॉयल गॉर्ज ब्रिज", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "রয়েল গর্জ ব্রিজ", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Skokloster Castle", "obj": "Sweden"}, "hi": {"subj": "स्कोक्लोस्टर कैसल", "obj": "स्वीडन"}, "bn": {"subj": "স্কোক্লোস্টার দুর্গ", "obj": "সুইডেন"}}
+{"en": {"subj": "Scharinska villa", "obj": "Sweden"}, "hi": {"subj": "शारिन्स्का विला", "obj": "स्वीडन"}, "bn": {"subj": "শারিনস্কা ভিলা", "obj": "সুইডেন"}}
+{"en": {"subj": "Wall of Love", "obj": "France"}, "hi": {"subj": "प्यार की दीवार", "obj": "फ्रांस"}, "bn": {"subj": "ভালোবাসার দেয়াল", "obj": "ফ্রান্স"}}
+{"en": {"subj": "Serengeti National Park", "obj": "Tanzania"}, "hi": {"subj": "सेरेन्गेटी राष्ट्रीय उद्यान", "obj": "तंजानिया"}, "bn": {"subj": "সেরেঙ্গেটি জাতীয় উদ্যান", "obj": "তানজানিয়া"}}
+{"en": {"subj": "Piazza di Spagna", "obj": "Italy"}, "hi": {"subj": "पियाज़ा डि स्पागना", "obj": "इटली"}, "bn": {"subj": "পিয়াজা ডি স্প্যাগনা", "obj": "ইতালি"}}
+{"en": {"subj": "Osmangazi Bridge", "obj": "Turkey"}, "hi": {"subj": "ओस्मंगाज़ी ब्रिज", "obj": "टर्की"}, "bn": {"subj": "ওসমানগাজী সেতু", "obj": "তুরস্ক"}}
+{"en": {"subj": "Warner Bros. Studio Tour London – The Making of Harry Potter", "obj": "United Kingdom"}, "hi": {"subj": "वार्नर ब्रदर्स स्टूडियो टूर लंदन - हैरी पॉटर का निर्माण", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "ওয়ার্নার ব্রাদার্স স্টুডিও ট্যুর লন্ডন – হ্যারি পটারের নির্মাণ", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Zhangjiajie Glass Bridge", "obj": "People's Republic of China"}, "hi": {"subj": "झांगजियाजी ग्लास ब्रिज", "obj": "चीनी जनवादी गणराज्य"}, "bn": {"subj": "ঝাংজিয়াজি কাচের সেতু", "obj": "গণপ্রজাতন্ত্রী চীন"}}
+{"en": {"subj": "Mount Vesuvius", "obj": "Italy"}, "hi": {"subj": "माउंट वेसुवियस", "obj": "इटली"}, "bn": {"subj": "মাউন্ট ভিসুভিয়াস", "obj": "ইতালি"}}
+{"en": {"subj": "avenue des Champs-Élysées", "obj": "France"}, "hi": {"subj": "एवेन्यू डेस चैंप्स-एलिसीस", "obj": "फ्रांस"}, "bn": {"subj": "অ্যাভিনিউ দেস চ্যাম্পস-এলিসিস", "obj": "ফ্রান্স"}}
+{"en": {"subj": "Place Bellecour", "obj": "France"}, "hi": {"subj": "प्लेस बेलेकॉर", "obj": "फ्रांस"}, "bn": {"subj": "বেলেকৌর স্থান", "obj": "ফ্রান্স"}}
+{"en": {"subj": "Berlin Hauptbahnhof", "obj": "Germany"}, "hi": {"subj": "बर्लिन हौप्टबहॉफ़", "obj": "जर्मनी"}, "bn": {"subj": "বার্লিন হাউপ্টবাহনহফ", "obj": "জার্মানি"}}
+{"en": {"subj": "Matterhorn", "obj": "Italy"}, "hi": {"subj": "Matterhorn", "obj": "इटली"}, "bn": {"subj": "ম্যাটারহর্ন", "obj": "ইতালি"}}
+{"en": {"subj": "Matterhorn", "obj": "Switzerland"}, "hi": {"subj": "Matterhorn", "obj": "स्विट्ज़रलैंड"}, "bn": {"subj": "ম্যাটারহর্ন", "obj": "সুইজারল্যান্ড"}}
+{"en": {"subj": "Basilica of Notre-Dame de Fourvière", "obj": "France"}, "hi": {"subj": "नोट्रे-डेम डे फोरविएर का बेसिलिका", "obj": "फ्रांस"}, "bn": {"subj": "নটর-ডেম ডি ফোরভিয়েরের ব্যাসিলিকা", "obj": "ফ্রান্স"}}
+{"en": {"subj": "Sistine Chapel", "obj": "Vatican City"}, "hi": {"subj": "सिस्टिन चैपल", "obj": "वेटिकन सिटी"}, "bn": {"subj": "সিস্টিন চ্যাপেল", "obj": "ভ্যাটিকান সিটি"}}
+{"en": {"subj": "Notre-Dame de Paris", "obj": "France"}, "hi": {"subj": "नोट्रे-डेम डे पेरिस", "obj": "फ्रांस"}, "bn": {"subj": "নটর-ডেম ডি প্যারিস", "obj": "ফ্রান্স"}}
+{"en": {"subj": "Neuschwanstein Castle", "obj": "Germany"}, "hi": {"subj": "नेउशवांस्टीन कैसल", "obj": "जर्मनी"}, "bn": {"subj": "নিউশওয়ানস্টাইন দুর্গ", "obj": "জার্মানি"}}
+{"en": {"subj": "Cologne Cathedral", "obj": "Germany"}, "hi": {"subj": "कोलोन कैथेड्रल", "obj": "जर्मनी"}, "bn": {"subj": "কোলন ক্যাথেড্রাল", "obj": "জার্মানি"}}
+{"en": {"subj": "15 July Martyrs Bridge", "obj": "Turkey"}, "hi": {"subj": "15 जुलाई शहीद पुल", "obj": "टर्की"}, "bn": {"subj": "১৫ জুলাই শহীদ সেতু", "obj": "তুরস্ক"}}
+{"en": {"subj": "Berlin Wall", "obj": "Germany"}, "hi": {"subj": "बर्लिन की दीवार", "obj": "जर्मनी"}, "bn": {"subj": "বার্লিন প্রাচীর", "obj": "জার্মানি"}}
+{"en": {"subj": "Vistula Lagoon", "obj": "Russia"}, "hi": {"subj": "विस्तुला लैगून", "obj": "रूस"}, "bn": {"subj": "ভিস্তুলা লেগুন", "obj": "রাশিয়া"}}
+{"en": {"subj": "Chichen Itza", "obj": "Mexico"}, "hi": {"subj": "चिचेन इट्ज़ा", "obj": "मेक्सिको"}, "bn": {"subj": "চিচেন ইৎজা", "obj": "মেক্সিকো"}}
+{"en": {"subj": "Westminster Abbey", "obj": "United Kingdom"}, "hi": {"subj": "वेस्टमिन्स्टर ऐबी", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "ওয়েস্টমিনস্টার অ্যাবে", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Colosseum", "obj": "Italy"}, "hi": {"subj": "कालीज़ीयम", "obj": "इटली"}, "bn": {"subj": "কলোসিয়াম", "obj": "ইতালি"}}
+{"en": {"subj": "Parthenon", "obj": "Greece"}, "hi": {"subj": "पार्थेनन", "obj": "ग्रीस"}, "bn": {"subj": "পার্থেনন", "obj": "গ্রীস"}}
+{"en": {"subj": "Orvieto Cathedral", "obj": "Italy"}, "hi": {"subj": "ओर्विएटो कैथेड्रल", "obj": "इटली"}, "bn": {"subj": "অরভিটো ক্যাথেড্রাল", "obj": "ইতালি"}}
+{"en": {"subj": "Great Wall of China", "obj": "People's Republic of China"}, "hi": {"subj": "चीन की महान दीवार", "obj": "चीनी जनवादी गणराज्य"}, "bn": {"subj": "চীনের মহাপ্রাচীর", "obj": "গণপ্রজাতন্ত্রী চীন"}}
+{"en": {"subj": "Hagia Sophia", "obj": "Turkey"}, "hi": {"subj": "हागिया सोफिया", "obj": "टर्की"}, "bn": {"subj": "হাগিয়া সোফিয়া", "obj": "তুরস্ক"}}
+{"en": {"subj": "St. Peter's Basilica", "obj": "Vatican City"}, "hi": {"subj": "सेंट पीटर्स बेसिलिका", "obj": "वेटिकन सिटी"}, "bn": {"subj": "সেন্ট পিটার্স ব্যাসিলিকা", "obj": "ভ্যাটিকান সিটি"}}
+{"en": {"subj": "Oreshek Fortress", "obj": "Russia"}, "hi": {"subj": "ओरेशेक किला", "obj": "रूस"}, "bn": {"subj": "ওরেশেক দুর্গ", "obj": "রাশিয়া"}}
+{"en": {"subj": "Mount Etna", "obj": "Italy"}, "hi": {"subj": "माउंट एटना", "obj": "इटली"}, "bn": {"subj": "মাউন্ট এটনা", "obj": "ইতালি"}}
+{"en": {"subj": "Milan Cathedral", "obj": "Italy"}, "hi": {"subj": "मिलान कैथेड्रल", "obj": "इटली"}, "bn": {"subj": "মিলান ক্যাথেড্রাল", "obj": "ইতালি"}}
+{"en": {"subj": "Wawel Castle", "obj": "Poland"}, "hi": {"subj": "वावेल कैसल", "obj": "पोलैंड"}, "bn": {"subj": "ওয়াওয়েল দুর্গ", "obj": "পোল্যান্ড"}}
+{"en": {"subj": "British Library", "obj": "United Kingdom"}, "hi": {"subj": "ब्रिटिश लाइब्रेरी", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "ব্রিটিশ লাইব্রেরি", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Brest Fortress", "obj": "Belarus"}, "hi": {"subj": "ब्रेस्ट किला", "obj": "बेलोरूस"}, "bn": {"subj": "ব্রেস্ট দুর্গ", "obj": "বেলারুশ"}}
+{"en": {"subj": "Swiss Alps", "obj": "Switzerland"}, "hi": {"subj": "स्विस आल्प्स", "obj": "स्विट्ज़रलैंड"}, "bn": {"subj": "সুইস আল্পস", "obj": "সুইজারল্যান্ড"}}
+{"en": {"subj": "Brühl's Terrace", "obj": "Germany"}, "hi": {"subj": "ब्रुहल्स टेरेस", "obj": "जर्मनी"}, "bn": {"subj": "ব্রুহলের টেরেস", "obj": "জার্মানি"}}
+{"en": {"subj": "Sacré-Cœur", "obj": "France"}, "hi": {"subj": "सेक्रे-कोर", "obj": "फ्रांस"}, "bn": {"subj": "স্যাক্রে-কোউর", "obj": "ফ্রান্স"}}
+{"en": {"subj": "Bursa Grand Mosque", "obj": "Turkey"}, "hi": {"subj": "बर्सा ग्रैंड मस्जिद", "obj": "टर्की"}, "bn": {"subj": "বুরসা গ্র্যান্ড মসজিদ", "obj": "তুরস্ক"}}
+{"en": {"subj": "Eiffel Tower", "obj": "France"}, "hi": {"subj": "एफिल टॉवर", "obj": "फ्रांस"}, "bn": {"subj": "আইফেল টাওয়ার", "obj": "ফ্রান্স"}}
+{"en": {"subj": "Great Pyramid of Giza", "obj": "Egypt"}, "hi": {"subj": "गीज़ा के महान पिरामिड", "obj": "मिस्र"}, "bn": {"subj": "গিজার গ্রেট পিরামিড", "obj": "মিশর"}}
+{"en": {"subj": "Cascata delle Marmore", "obj": "Italy"}, "hi": {"subj": "कैस्काटा डेल्ले मार्मोरे", "obj": "इटली"}, "bn": {"subj": "ক্যাসকাটা ডেলে মারমোর", "obj": "ইতালি"}}
+{"en": {"subj": "Stonehenge", "obj": "United Kingdom"}, "hi": {"subj": "स्टोनहेंज", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "স্টোনহেঞ্জ", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Red Square", "obj": "Russia"}, "hi": {"subj": "लाल चतुर्भुज", "obj": "रूस"}, "bn": {"subj": "রেড স্কয়ার", "obj": "রাশিয়া"}}
+{"en": {"subj": "Ming tombs", "obj": "People's Republic of China"}, "hi": {"subj": "मिंग कब्रें", "obj": "चीनी जनवादी गणराज्य"}, "bn": {"subj": "মিং সমাধি", "obj": "গণপ্রজাতন্ত্রী চীন"}}
+{"en": {"subj": "Big Ben", "obj": "United Kingdom"}, "hi": {"subj": "बिग बेन", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "বিগ বেন", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Buckingham Palace", "obj": "United Kingdom"}, "hi": {"subj": "बकिंघम पैलेस", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "বাকিংহাম প্রাসাদ", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Windsor Castle", "obj": "United Kingdom"}, "hi": {"subj": "विंडसर कैसल", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "উইন্ডসর দুর্গ", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Borobudur", "obj": "Indonesia"}, "hi": {"subj": "बोरोबुदुर", "obj": "इंडोनेशिया"}, "bn": {"subj": "বোরোবুদুর", "obj": "ইন্দোনেশিয়া"}}
+{"en": {"subj": "Ephesus", "obj": "Turkey"}, "hi": {"subj": "इफिसुस", "obj": "टर्की"}, "bn": {"subj": "ইফিষ", "obj": "তুরস্ক"}}
+{"en": {"subj": "Terracotta Army", "obj": "People's Republic of China"}, "hi": {"subj": "टेराकोटा सेना", "obj": "चीनी जनवादी गणराज्य"}, "bn": {"subj": "টেরাকোটা আর্মি", "obj": "গণপ্রজাতন্ত্রী চীন"}}
+{"en": {"subj": "Viñales Valley", "obj": "Cuba"}, "hi": {"subj": "विनालेस घाटी", "obj": "क्यूबा"}, "bn": {"subj": "ভিনালেস ভ্যালি", "obj": "কিউবা"}}
+{"en": {"subj": "Rialto Bridge", "obj": "Italy"}, "hi": {"subj": "रियाल्टो ब्रिज", "obj": "इटली"}, "bn": {"subj": "রিয়ালটো সেতু", "obj": "ইতালি"}}
+{"en": {"subj": "Bridge of Sighs", "obj": "Italy"}, "hi": {"subj": "ब्रिज ऑफ साइज", "obj": "इटली"}, "bn": {"subj": "দীর্ঘশ্বাসের সেতু", "obj": "ইতালি"}}
+{"en": {"subj": "Covent Garden", "obj": "United Kingdom"}, "hi": {"subj": "कोवेंट गार्डन", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "কভেন্ট গার্ডেন", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Hadrian's Wall", "obj": "United Kingdom"}, "hi": {"subj": "हैड्रियन की दीवार", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "হ্যাড্রিয়ানের ওয়াল", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Rosendal Palace", "obj": "Sweden"}, "hi": {"subj": "रोसेंडल पैलेस", "obj": "स्वीडन"}, "bn": {"subj": "রোজেন্ডাল প্রাসাদ", "obj": "সুইডেন"}}
+{"en": {"subj": "Tower of London", "obj": "United Kingdom"}, "hi": {"subj": "लंदन के टॉवर", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "লন্ডনের টাওয়ার", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Western Tatras", "obj": "Slovakia"}, "hi": {"subj": "पश्चिमी टाट्रास", "obj": "स्लोवाकिया"}, "bn": {"subj": "পশ্চিমা তাত্রা", "obj": "স্লোভাকিয়া"}}
+{"en": {"subj": "Crimean Trolleybus", "obj": "Ukraine"}, "hi": {"subj": "क्रीमियन ट्रॉलीबस", "obj": "यूक्रेन"}, "bn": {"subj": "ক্রিমিয়ান ট্রলিবাস", "obj": "ইউক্রেন"}}
+{"en": {"subj": "Ubud", "obj": "Indonesia"}, "hi": {"subj": "उबुद", "obj": "इंडोनेशिया"}, "bn": {"subj": "উবুদ", "obj": "ইন্দোনেশিয়া"}}
+{"en": {"subj": "Prague Zoo", "obj": "Czech Republic"}, "hi": {"subj": "प्राग चिड़ियाघर", "obj": "चेक रिपब्लिक"}, "bn": {"subj": "প্রাগ চিড়িয়াখানা", "obj": "চেক প্রজাতন্ত্র"}}
+{"en": {"subj": "Feldherrnhalle", "obj": "Germany"}, "hi": {"subj": "फ़ेल्डहेरनहाल", "obj": "जर्मनी"}, "bn": {"subj": "ফেল্ডেরনহ্যালে", "obj": "জার্মানি"}}
+{"en": {"subj": "Ħaġar Qim", "obj": "Malta"}, "hi": {"subj": "हागर क़िम", "obj": "माल्टा"}, "bn": {"subj": "হাগার কিম", "obj": "মাল্টা"}}
+{"en": {"subj": "Nördlingen", "obj": "Germany"}, "hi": {"subj": "नोर्डलिंगन", "obj": "जर्मनी"}, "bn": {"subj": "নর্ডলিংগেন", "obj": "জার্মানি"}}
+{"en": {"subj": "Besakih", "obj": "Indonesia"}, "hi": {"subj": "बेसाकिह", "obj": "इंडोनेशिया"}, "bn": {"subj": "বেসাকিহ", "obj": "ইন্দোনেশিয়া"}}
+{"en": {"subj": "Saint Sophia Cathedral", "obj": "Ukraine"}, "hi": {"subj": "सेंट सोफिया कैथेड्रल", "obj": "यूक्रेन"}, "bn": {"subj": "সেন্ট সোফিয়া ক্যাথেড্রাল", "obj": "ইউক্রেন"}}
+{"en": {"subj": "Otrar", "obj": "Kazakhstan"}, "hi": {"subj": "अन्य", "obj": "कजाखस्तान"}, "bn": {"subj": "ওট্রার", "obj": "কাজাখস্তান"}}
+{"en": {"subj": "Tarxien Temples", "obj": "Malta"}, "hi": {"subj": "टार्क्सियन मंदिर", "obj": "माल्टा"}, "bn": {"subj": "টার্কিয়েন মন্দির", "obj": "মাল্টা"}}
+{"en": {"subj": "Ipatiev Monastery", "obj": "Russia"}, "hi": {"subj": "इपटिव मठ", "obj": "रूस"}, "bn": {"subj": "ইপাতিয়েভ মঠ", "obj": "রাশিয়া"}}
+{"en": {"subj": "Glastonbury Tor", "obj": "United Kingdom"}, "hi": {"subj": "ग्लैस्टनबरी टोर", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "গ্লাস্টনবেরি টর", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Sümela Monastery", "obj": "Turkey"}, "hi": {"subj": "सुमेला मठ", "obj": "टर्की"}, "bn": {"subj": "সুমেলা মঠ", "obj": "তুরস্ক"}}
+{"en": {"subj": "Fitzwilliam Museum", "obj": "United Kingdom"}, "hi": {"subj": "फिट्ज़विलियम संग्रहालय", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "ফিটজউইলিয়াম জাদুঘর", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Nuruosmani Mosque", "obj": "Turkey"}, "hi": {"subj": "नूरूसमानी मस्जिद", "obj": "टर्की"}, "bn": {"subj": "নুরুউসমানি মসজিদ", "obj": "তুরস্ক"}}
+{"en": {"subj": "Glasgow Cathedral", "obj": "United Kingdom"}, "hi": {"subj": "ग्लासगो कैथेड्रल", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "গ্লাসগো ক্যাথেড্রাল", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Gülhane Park", "obj": "Turkey"}, "hi": {"subj": "गुल्हाने पार्क", "obj": "टर्की"}, "bn": {"subj": "গুলহান পার্ক", "obj": "তুরস্ক"}}
+{"en": {"subj": "The Motherland Calls", "obj": "Russia"}, "hi": {"subj": "मातृभूमि पुकारती है", "obj": "रूस"}, "bn": {"subj": "মাতৃভূমি ডাকছে", "obj": "রাশিয়া"}}
+{"en": {"subj": "Tsarskoye Selo", "obj": "Russia"}, "hi": {"subj": "त्सार्स्कोये सेलो", "obj": "रूस"}, "bn": {"subj": "সারস্কয় সেলো", "obj": "রাশিয়া"}}
+{"en": {"subj": "St. Nicholas Naval Cathedral, St. Petersburg", "obj": "Russia"}, "hi": {"subj": "सेंट निकोलस नेवल कैथेड्रल, सेंट पीटर्सबर्ग", "obj": "रूस"}, "bn": {"subj": "সেন্ট নিকোলাস নেভাল ক্যাথেড্রাল, সেন্ট পিটার্সবার্গ", "obj": "রাশিয়া"}}
+{"en": {"subj": "Old Royal Naval College", "obj": "United Kingdom"}, "hi": {"subj": "ओल्ड रॉयल नेवल कॉलेज", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "পুরাতন রয়েল নেভাল কলেজ", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Promenade des Anglais", "obj": "France"}, "hi": {"subj": "प्रोमेनेड डेस एंग्लेस", "obj": "फ्रांस"}, "bn": {"subj": "প্রমনেড দেস অ্যাংলাইস", "obj": "ফ্রান্স"}}
+{"en": {"subj": "RAF Museum London", "obj": "United Kingdom"}, "hi": {"subj": "आरएएफ संग्रहालय लंदन", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "লন্ডনের আরএএফ মিউজিয়াম", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Cumalıkızık", "obj": "Turkey"}, "hi": {"subj": "कुमालिकिज़िक", "obj": "टर्की"}, "bn": {"subj": "কুমালিকিজিক", "obj": "তুরস্ক"}}
+{"en": {"subj": "Masjid Sultan", "obj": "Singapore"}, "hi": {"subj": "मस्जिद सुल्तान", "obj": "सिंगापुर"}, "bn": {"subj": "মসজিদ সুলতান", "obj": "সিঙ্গাপুর"}}
+{"en": {"subj": "Amaravathi", "obj": "India"}, "hi": {"subj": "अमरावती", "obj": "भारत"}, "bn": {"subj": "অমরাবতী", "obj": "ভারত"}}
+{"en": {"subj": "Ortaköy", "obj": "Turkey"}, "hi": {"subj": "ओर्ताकोय", "obj": "टर्की"}, "bn": {"subj": "ওরতাকোয়", "obj": "তুরস্ক"}}
+{"en": {"subj": "Al Faisaliah Centre", "obj": "Saudi Arabia"}, "hi": {"subj": "अल फ़ैसलिया सेंटर", "obj": "सऊदी अरब"}, "bn": {"subj": "আল ফয়সালিয়া সেন্টার", "obj": "সৌদি আরব"}}
+{"en": {"subj": "Capitol Hill", "obj": "United States of America"}, "hi": {"subj": "कैपिटल हिल", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "ক্যাপিটল হিল", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Puente de la Mujer", "obj": "Argentina"}, "hi": {"subj": "पुएंते डे ला म्यूजेर", "obj": "अर्जेंटीना"}, "bn": {"subj": "পুয়েন্তে দে লা মুজের", "obj": "আর্জেন্টিনা"}}
+{"en": {"subj": "Little India", "obj": "Singapore"}, "hi": {"subj": "छोटा भारत", "obj": "सिंगापुर"}, "bn": {"subj": "লিটল ইন্ডিয়া", "obj": "সিঙ্গাপুর"}}
+{"en": {"subj": "Tomb of Cyrus the Great", "obj": "Iran"}, "hi": {"subj": "साइरस महान का मकबरा", "obj": "ईरान"}, "bn": {"subj": "সাইরাস দ্য গ্রেটের সমাধি", "obj": "ইরান"}}
+{"en": {"subj": "Alamo Mission in San Antonio", "obj": "United States of America"}, "hi": {"subj": "सैन एंटोनियो में अलामो मिशन", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "সান আন্তোনিওতে আলামো মিশন", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Düden Waterfalls", "obj": "Turkey"}, "hi": {"subj": "ड्यूडेन झरने", "obj": "टर्की"}, "bn": {"subj": "ডুডেন জলপ্রপাত", "obj": "তুরস্ক"}}
+{"en": {"subj": "Kekova", "obj": "Turkey"}, "hi": {"subj": "केकोवा", "obj": "टर्की"}, "bn": {"subj": "কেকোভা", "obj": "তুরস্ক"}}
+{"en": {"subj": "Kallang", "obj": "Singapore"}, "hi": {"subj": "कलंग", "obj": "सिंगापुर"}, "bn": {"subj": "কালাং", "obj": "সিঙ্গাপুর"}}
+{"en": {"subj": "Merlion Park", "obj": "Singapore"}, "hi": {"subj": "मेर्लिओन पार्क", "obj": "सिंगापुर"}, "bn": {"subj": "মার্লিয়ন পার্ক", "obj": "সিঙ্গাপুর"}}
+{"en": {"subj": "The Museum of Innocence", "obj": "Turkey"}, "hi": {"subj": "मासूमियत का संग्रहालय", "obj": "टर्की"}, "bn": {"subj": "ইনোসেন্সের জাদুঘর", "obj": "তুরস্ক"}}
+{"en": {"subj": "Presidential Palace of Turkey", "obj": "Turkey"}, "hi": {"subj": "तुर्की का राष्ट्रपति भवन", "obj": "टर्की"}, "bn": {"subj": "তুরস্কের রাষ্ট্রপতি প্রাসাদ", "obj": "তুরস্ক"}}
+{"en": {"subj": "Angel Falls", "obj": "Venezuela"}, "hi": {"subj": "देव दूत प्रपात", "obj": "वेनेज़ुएला"}, "bn": {"subj": "অ্যাঞ্জেল জলপ্রপাত", "obj": "ভেনেজুয়েলা"}}
+{"en": {"subj": "Table Mountain", "obj": "South Africa"}, "hi": {"subj": "टेबल माउंटेन", "obj": "दक्षिण अफ़्रीका"}, "bn": {"subj": "টেবিল মাউন্টেন", "obj": "দক্ষিণ আফ্রিকা"}}
+{"en": {"subj": "Mount Kumgang Tourist Region", "obj": "North Korea"}, "hi": {"subj": "माउंट कुमगांग पर्यटन क्षेत्र", "obj": "उत्तर कोरिया"}, "bn": {"subj": "মাউন্ট কুমগাং পর্যটন অঞ্চল", "obj": "উত্তর কোরিয়া"}}
+{"en": {"subj": "Chapel of the Ascension", "obj": "State of Palestine"}, "hi": {"subj": "चैपल ऑफ द एसेंशन", "obj": "फिलिस्तीन राज्य"}, "bn": {"subj": "অ্যাসেনশনের চ্যাপেল", "obj": "ফিলিস্তিন রাষ্ট্র"}}
+{"en": {"subj": "Torres del Paine National Park", "obj": "Chile"}, "hi": {"subj": "टोरेस डेल पेन राष्ट्रीय उद्यान", "obj": "चिली"}, "bn": {"subj": "টরেস ডেল পেইন জাতীয় উদ্যান", "obj": "চিলি"}}
+{"en": {"subj": "Canaima National Park", "obj": "Venezuela"}, "hi": {"subj": "कैनाईमा राष्ट्रीय उद्यान", "obj": "वेनेज़ुएला"}, "bn": {"subj": "ক্যানাইমা জাতীয় উদ্যান", "obj": "ভেনেজুয়েলা"}}
+{"en": {"subj": "Taq-i Kisra", "obj": "Iraq"}, "hi": {"subj": "ताक़-ए-किसरा", "obj": "इराक"}, "bn": {"subj": "তাক-ই কিসরা", "obj": "ইরাক"}}
+{"en": {"subj": "Sirius Arena", "obj": "Russia"}, "hi": {"subj": "सिरियस एरिना", "obj": "रूस"}, "bn": {"subj": "সিরিয়াস এরিনা", "obj": "রাশিয়া"}}
+{"en": {"subj": "The Palace Museum", "obj": "People's Republic of China"}, "hi": {"subj": "पैलेस संग्रहालय", "obj": "चीनी जनवादी गणराज्य"}, "bn": {"subj": "প্রাসাদ জাদুঘর", "obj": "গণপ্রজাতন্ত্রী চীন"}}
+{"en": {"subj": "rue Mouffetard", "obj": "France"}, "hi": {"subj": "रुए मउफ़ेटार्ड", "obj": "फ्रांस"}, "bn": {"subj": "অনুসরণ", "obj": "ফ্রান্স"}}
+{"en": {"subj": "Roman Baths", "obj": "United Kingdom"}, "hi": {"subj": "रोमन स्नान", "obj": "यूनाइटेड किंगडम"}, "bn": {"subj": "রোমান স্নানাগার", "obj": "যুক্তরাজ্য"}}
+{"en": {"subj": "Singapore Zoo", "obj": "Singapore"}, "hi": {"subj": "सिंगापुर चिड़ियाघर", "obj": "सिंगापुर"}, "bn": {"subj": "সিঙ্গাপুর চিড়িয়াখানা", "obj": "সিঙ্গাপুর"}}
+{"en": {"subj": "Little White House", "obj": "United States of America"}, "hi": {"subj": "छोटा सफ़ेद घर", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "ছোট্ট হোয়াইট হাউস", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Orchard Road", "obj": "Singapore"}, "hi": {"subj": "ऑर्चर्ड रोड", "obj": "सिंगापुर"}, "bn": {"subj": "অর্চার্ড রোড", "obj": "সিঙ্গাপুর"}}
+{"en": {"subj": "Sleeping Beauty Castle", "obj": "United States of America"}, "hi": {"subj": "स्लीपिंग ब्यूटी कैसल", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "স্লিপিং বিউটি ক্যাসেল", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Drottningholm Palace Theatre", "obj": "Sweden"}, "hi": {"subj": "ड्रोटिंगहोम पैलेस थिएटर", "obj": "स्वीडन"}, "bn": {"subj": "ড্রটনিংহোম প্যালেস থিয়েটার", "obj": "সুইডেন"}}
+{"en": {"subj": "Alcazaba of Málaga", "obj": "Spain"}, "hi": {"subj": "अल्काज़ाबा ऑफ़ मलागा", "obj": "स्पेन"}, "bn": {"subj": "মালাগার আলকাজাবা", "obj": "স্পেন"}}
+{"en": {"subj": "Louvre Abu Dhabi", "obj": "United Arab Emirates"}, "hi": {"subj": "लौवर अबू धाबी", "obj": "संयुक्त अरब अमीरात"}, "bn": {"subj": "লুভর আবুধাবি", "obj": "সংযুক্ত আরব আমিরাত"}}
+{"en": {"subj": "Navy Pier", "obj": "United States of America"}, "hi": {"subj": "नौसेना घाट", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "নেভি পিয়ার", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Château de Montsoreau-Museum of Contemporary Art", "obj": "France"}, "hi": {"subj": "शैटॉ डे मोंटसोरो-समकालीन कला संग्रहालय", "obj": "फ्रांस"}, "bn": {"subj": "শ্যাটো দে মন্টসোরো-সমসাময়িক শিল্প জাদুঘর", "obj": "ফ্রান্স"}}
+{"en": {"subj": "Antonis Tritsis Metropolitan Park", "obj": "Greece"}, "hi": {"subj": "एंटोनिस ट्रिटिस मेट्रोपॉलिटन पार्क", "obj": "ग्रीस"}, "bn": {"subj": "অ্যান্টনিস ট্রিটিস মেট্রোপলিটন পার্ক", "obj": "গ্রীস"}}
+{"en": {"subj": "Western Rapid Diameter", "obj": "Russia"}, "hi": {"subj": "पश्चिमी रैपिड व्यास", "obj": "रूस"}, "bn": {"subj": "পশ্চিমা দ্রুত ব্যাস", "obj": "রাশিয়া"}}
+{"en": {"subj": "Redwood National and State Parks", "obj": "United States of America"}, "hi": {"subj": "रेडवुड राष्ट्रीय और राज्य पार्क", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "রেডউড জাতীয় ও রাজ্য উদ্যান", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Bolívar Square", "obj": "Venezuela"}, "hi": {"subj": "बोलिवर स्क्वायर", "obj": "वेनेज़ुएला"}, "bn": {"subj": "বলিভার স্কয়ার", "obj": "ভেনেজুয়েলা"}}
+{"en": {"subj": "Soviet War Memorial", "obj": "Germany"}, "hi": {"subj": "सोवियत युद्ध स्मारक", "obj": "जर्मनी"}, "bn": {"subj": "সোভিয়েত যুদ্ধ স্মারক", "obj": "জার্মানি"}}
+{"en": {"subj": "The Little Mermaid", "obj": "Denmark"}, "hi": {"subj": "नन्हीं जलपरी", "obj": "डेनमार्क"}, "bn": {"subj": "ছোট্ট মারমেইড", "obj": "ডেনমার্ক"}}
+{"en": {"subj": "Belém Tower", "obj": "Portugal"}, "hi": {"subj": "बेलेम टॉवर", "obj": "पुर्तगाल"}, "bn": {"subj": "বেলেম টাওয়ার", "obj": "পর্তুগাল"}}
+{"en": {"subj": "Great Geysir", "obj": "Iceland"}, "hi": {"subj": "महान गीजर", "obj": "आइसलैंड"}, "bn": {"subj": "গ্রেট গিসির", "obj": "আইসল্যান্ড"}}
+{"en": {"subj": "Copenhagen Zoo", "obj": "Denmark"}, "hi": {"subj": "कोपेनहेगन चिड़ियाघर", "obj": "डेनमार्क"}, "bn": {"subj": "কোপেনহেগেন চিড়িয়াখানা", "obj": "ডেনমার্ক"}}
+{"en": {"subj": "Jemaa el-Fnaa", "obj": "Morocco"}, "hi": {"subj": "जेमा अल-फना", "obj": "मोरक्को"}, "bn": {"subj": "জেমা এল-ফনা", "obj": "মরক্কো"}}
+{"en": {"subj": "Hofburg", "obj": "Austria"}, "hi": {"subj": "होफबर्ग", "obj": "ऑस्ट्रिया"}, "bn": {"subj": "হফবার্গ", "obj": "অস্ট্রিয়া"}}
+{"en": {"subj": "Ban Jelačić Square", "obj": "Croatia"}, "hi": {"subj": "बान जेलासीक स्क्वायर", "obj": "क्रोएशिया"}, "bn": {"subj": "বান জেলাচিচ স্কয়ার", "obj": "ক্রোয়েশিয়া"}}
+{"en": {"subj": "Hundertwasserhaus", "obj": "Austria"}, "hi": {"subj": "हंडर्टवासेरहाउस", "obj": "ऑस्ट्रिया"}, "bn": {"subj": "হান্ডারটওয়াসারহাউস", "obj": "অস্ট্রিয়া"}}
+{"en": {"subj": "Euromast", "obj": "Netherlands"}, "hi": {"subj": "यूरोमास्ट", "obj": "नीदरलैंड"}, "bn": {"subj": "ইউরোমাস্ট", "obj": "নেদারল্যান্ডস"}}
+{"en": {"subj": "Mangla Dam", "obj": "Pakistan"}, "hi": {"subj": "मंगला बांध", "obj": "पाकिस्तान"}, "bn": {"subj": "মংলা বাঁধ", "obj": "পাকিস্তান"}}
+{"en": {"subj": "Lake Retba", "obj": "Senegal"}, "hi": {"subj": "रेतबा झील", "obj": "सेनेगल"}, "bn": {"subj": "লেক রেতবা", "obj": "সেনেগাল"}}
+{"en": {"subj": "Magura Cave", "obj": "Bulgaria"}, "hi": {"subj": "मगुरा गुफा", "obj": "बुल्गारिया"}, "bn": {"subj": "মাগুরা গুহা", "obj": "বুলগেরিয়া"}}
+{"en": {"subj": "Goa Gajah", "obj": "Indonesia"}, "hi": {"subj": "गोवा गजह", "obj": "इंडोनेशिया"}, "bn": {"subj": "গোয়া গাজাহ", "obj": "ইন্দোনেশিয়া"}}
+{"en": {"subj": "Vatican Necropolis", "obj": "Vatican City"}, "hi": {"subj": "वेटिकन नेक्रोपोलिस", "obj": "वेटिकन सिटी"}, "bn": {"subj": "ভ্যাটিকান নেক্রোপলিস", "obj": "ভ্যাটিকান সিটি"}}
+{"en": {"subj": "Pura Ulun Danu Bratan", "obj": "Indonesia"}, "hi": {"subj": "पुरा उलुन दानु ब्रतन", "obj": "इंडोनेशिया"}, "bn": {"subj": "পুরা উলুন দানু ব্রাতান", "obj": "ইন্দোনেশিয়া"}}
+{"en": {"subj": "Spasskaya Tower", "obj": "Russia"}, "hi": {"subj": "स्पास्काया टॉवर", "obj": "रूस"}, "bn": {"subj": "স্পাস্কায়া টাওয়ার", "obj": "রাশিয়া"}}
+{"en": {"subj": "Kresty Prison", "obj": "Russia"}, "hi": {"subj": "क्रेस्टी जेल", "obj": "रूस"}, "bn": {"subj": "ক্রেস্টি কারাগার", "obj": "রাশিয়া"}}
+{"en": {"subj": "House of Wonders", "obj": "Zanzibar Islands"}, "hi": {"subj": "आश्चर्यों का घर", "obj": "ज़ांज़ीबार द्वीप समूह"}, "bn": {"subj": "হাউস অফ ওয়ান্ডার্স", "obj": "জাঞ্জিবার দ্বীপপুঞ্জ"}}
+{"en": {"subj": "General Staff Building", "obj": "Russia"}, "hi": {"subj": "जनरल स्टाफ बिल्डिंग", "obj": "रूस"}, "bn": {"subj": "জেনারেল স্টাফ ভবন", "obj": "রাশিয়া"}}
+{"en": {"subj": "National Museum of Archaeology", "obj": "Malta"}, "hi": {"subj": "राष्ट्रीय पुरातत्व संग्रहालय", "obj": "माल्टा"}, "bn": {"subj": "জাতীয় প্রত্নতত্ত্ব জাদুঘর", "obj": "মাল্টা"}}
+{"en": {"subj": "Calea Victoriei", "obj": "Romania"}, "hi": {"subj": "कैलिया विक्टोरिई", "obj": "रोमानिया"}, "bn": {"subj": "অনুসরণ", "obj": "রোমানিয়া"}}
+{"en": {"subj": "Yusupov Palace on Moika", "obj": "Russia"}, "hi": {"subj": "मोइका पर युसुपोव पैलेस", "obj": "रूस"}, "bn": {"subj": "মোইকার ইউসুপভ প্রাসাদ", "obj": "রাশিয়া"}}
+{"en": {"subj": "Hyatt Regency Paris Etoile", "obj": "France"}, "hi": {"subj": "हयात रीजेंसी पेरिस एटोइल", "obj": "फ्रांस"}, "bn": {"subj": "হায়াত রিজেন্সি প্যারিস ইটোয়েল", "obj": "ফ্রান্স"}}
+{"en": {"subj": "Puente romano", "obj": "Spain"}, "hi": {"subj": "पुएंते रोमानो", "obj": "स्पेन"}, "bn": {"subj": "পুয়েন্তে রোমানো", "obj": "স্পেন"}}
+{"en": {"subj": "Arecibo Observatory", "obj": "United States of America"}, "hi": {"subj": "एरेसिबो वेधशाला", "obj": "संयुक्त राज्य अमेरिका"}, "bn": {"subj": "আরেসিবো অবজারভেটরি", "obj": "মার্কিন যুক্তরাষ্ট্র"}}
+{"en": {"subj": "Arecibo Observatory", "obj": "Puerto Rico"}, "hi": {"subj": "एरेसिबो वेधशाला", "obj": "प्यूर्टो रिको"}, "bn": {"subj": "আরেসিবো অবজারভেটরি", "obj": "পুয়ের্তো রিকো"}}
+{"en": {"subj": "Bacho Kiro cave", "obj": "Bulgaria"}, "hi": {"subj": "बाचो किरो गुफा", "obj": "बुल्गारिया"}, "bn": {"subj": "বাচো কিরো গুহা", "obj": "বুলগেরিয়া"}}
+{"en": {"subj": "Bangabhaban", "obj": "Bangladesh"}, "hi": {"subj": "बंगभवन", "obj": "बांग्लादेश"}, "bn": {"subj": "বঙ্গভবন", "obj": "বাংলাদেশ"}}
+{"en": {"subj": "Yavuz Sultan Selim Bridge", "obj": "Turkey"}, "hi": {"subj": "यावुज़ सुल्तान सेलिम ब्रिज", "obj": "टर्की"}, "bn": {"subj": "ইয়াভুজ সুলতান সেলিম সেতু", "obj": "তুরস্ক"}}
+{"en": {"subj": "Keukenhof", "obj": "Netherlands"}, "hi": {"subj": "Keukenhof", "obj": "नीदरलैंड"}, "bn": {"subj": "কেউকেনহফ", "obj": "নেদারল্যান্ডস"}}
+{"en": {"subj": "Alexandrinsky Theatre", "obj": "Russia"}, "hi": {"subj": "एलेक्ज़ेंड्रिन्स्की थिएटर", "obj": "रूस"}, "bn": {"subj": "আলেকজান্দ্রিনস্কি থিয়েটার", "obj": "রাশিয়া"}}
